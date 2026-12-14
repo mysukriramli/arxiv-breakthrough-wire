@@ -2,3 +2,522 @@
 > Autonomous intelligence on novel architectures and SOTA benchmark claims.
 
 ## High-Impact Papers
+### MetaEnv: Scaling World Complexity in Tool Environment Synthesis
+- **ArXiv ID:** [oai:arXiv.org:2612.17495v1](oai:arXiv.org:2612.17495v1)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.17495v1 Announce Type: new  Abstract: Training tool-use agents built on large language models (LLMs) requires executable environments. Recent work scales the number of synthesized environments and tools but overlooks world complexity, the amount of state and rules in e
+
+### PMI-OE: Propagating Decision Uncertainty to Final Outcomes in Multi-Step LLM Systems
+- **ArXiv ID:** [oai:arXiv.org:2612.17799v1](oai:arXiv.org:2612.17799v1)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.17799v1 Announce Type: new  Abstract: LLM agents solve complex tasks through multi-step decision processes, including intermediate reasoning and interactions with tools or environments, before producing a final answer or terminal state. Existing uncertainty quantificat
+
+### SPIFFY-MCMC: Speed-Partitioned InFerence with Fidelity laYers for MCMC
+- **ArXiv ID:** [oai:arXiv.org:2612.17898v1](oai:arXiv.org:2612.17898v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.17898v1 Announce Type: new  Abstract: Markov chain Monte Carlo (MCMC) methods are widely used to draw samples from complex probability distributions when direct analytical solutions are infeasible. Multi-fidelity MCMC methods accelerate inference by exploiting cheap, l
+
+### RetroGraft: Verifier-Guided Multi-Scale Repair for LLM-Based Retrosynthesis Planning
+- **ArXiv ID:** [oai:arXiv.org:2612.17986v1](oai:arXiv.org:2612.17986v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.17986v1 Announce Type: new  Abstract: Multistep retrosynthesis planning aims to identify feasible synthesis routes from target molecules to commercially available starting materials. Despite recent progress in planning with large language models (LLMs), direct route ge
+
+### Ontology-Driven Agents for Industrial Asset Operations
+- **ArXiv ID:** [oai:arXiv.org:2612.18004v1](oai:arXiv.org:2612.18004v1)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.18004v1 Announce Type: new  Abstract: Large language model (LLM) agents for industrial asset operations must reason jointly over equipment hierarchies, high-frequency sensor telemetry, failure-mode mappings, and maintenance histories. When operational records remain fr
+
+### Context-Guided Churn Prediction: Explainable Farmer Engagement in Agricultural Chatbots
+- **ArXiv ID:** [oai:arXiv.org:2612.18038v1](oai:arXiv.org:2612.18038v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18038v1 Announce Type: new  Abstract: LLM-powered chatbots are increasingly critical for smallholder farmers, yet face severe user churn limiting their long-term impact. In collaboration with Digital Green, whose FarmerChat serves over 830,000 farmers, we address churn
+
+### ViRAN: Coordinating Task-Aware Video Delivery and RAN Capacity Control
+- **ArXiv ID:** [oai:arXiv.org:2612.18067v1](oai:arXiv.org:2612.18067v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18067v1 Announce Type: new  Abstract: Emerging applications such as edge-assisted perception, remote inspection, and human-robot collaboration require video evidence tailored to specific tasks. Although task-aware video processing can reduce transmission volume, payloa
+
+### VEL: Verifiable Experiential Learning for Recursive Self-Improving Agents
+- **ArXiv ID:** [oai:arXiv.org:2612.18128v1](oai:arXiv.org:2612.18128v1)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18128v1 Announce Type: new  Abstract: Large language model (LLM) agents are increasingly applied to long-horizon tasks that require sustained interactions and iterative decision-making. In such environments, agents often need to learn from their previous attempts, impr
+
+### GenByCode: Can Coding Agents Do the Job of Image Generation Models?
+- **ArXiv ID:** [oai:arXiv.org:2612.18142v1](oai:arXiv.org:2612.18142v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18142v1 Announce Type: new  Abstract: Recent work has explored the potential of coding agents for programmatic image generation with an inspectable creation process. However, prior benchmarks for programmatic drawing focus on structured graphics (e.g., icons, diagrams,
+
+### PolySplat: Workload-Regime-Aware Rasterization for 3D Gaussian Splatting
+- **ArXiv ID:** [oai:arXiv.org:2612.18148v1](oai:arXiv.org:2612.18148v1)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.18148v1 Announce Type: new  Abstract: Rasterization dictates the interactive budget of 3D Gaussian Splatting (3DGS). However, the comparative speed of modern CUDA rasterizers is typically evaluated on a narrow canonical benchmark, masking severe regime-dependent perfor
+
+### MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation
+- **ArXiv ID:** [oai:arXiv.org:2612.18167v1](oai:arXiv.org:2612.18167v1) [[GitHub]](https://github.com/dptech-corp/MolParser)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18167v1 Announce Type: new  Abstract: The growing use of AI agents in scientific literature analysis increases the need for optical chemical structure recognition (OCSR) that reliably converts molecular diagrams into machine-readable representations. MolParser has enab
+
+### Convergence-Aware Temporal Exit for Efficient Spiking Neural Network Inference
+- **ArXiv ID:** [oai:arXiv.org:2612.18185v1](oai:arXiv.org:2612.18185v1)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18185v1 Announce Type: new  Abstract: Spiking Neural Networks (SNNs) have long been plagued by inefficiency in multi-timestep iterative inference. Existing early exit methods rely solely on spatial metrics and ignore spike temporal dynamics, resulting in suboptimal eff
+
+### RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and Runtime Co-Design
+- **ArXiv ID:** [oai:arXiv.org:2612.18215v1](oai:arXiv.org:2612.18215v1)
+- **Architecture:** `Mixture of Experts (MoE)` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.18215v1 Announce Type: new  Abstract: Recursive self-improvement (RSI) via coding agents offers a promising paradigm for automating ML infrastructure iteration. In our production post-training and reinforcement learning (RL) stack, tightly coupling distributed training
+
+### Management-Driven AI Agent Teams for Accelerating Computational Engineering Research
+- **ArXiv ID:** [oai:arXiv.org:2612.18238v1](oai:arXiv.org:2612.18238v1) [[GitHub]](https://github.com/zxy239/AgentTeams4Eng)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.18238v1 Announce Type: new  Abstract: Computational engineering problems are often multi-physics and described by data from several sensing and interpretation methods. Finding a method for such a problem is an optimisation over a large space of methods and still relies
+
+### DartMoQP: A Unified Framework for Mixed-Precision Quantization and Pruning of Mixture-of-Experts Models
+- **ArXiv ID:** [oai:arXiv.org:2612.18252v1](oai:arXiv.org:2612.18252v1) [[GitHub]](https://github.com/zzningxp/DartMoQ)
+- **Architecture:** `Mixture of Experts (MoE)` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18252v1 Announce Type: new  Abstract: The massive parameter count of Mixture-of-Experts (MoE) models makes compression essential, yet existing methods either treat quantization and pruning as disjoint objectives or unify them through weight-space surrogates that break 
+
+### ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution
+- **ArXiv ID:** [oai:arXiv.org:2612.18323v1](oai:arXiv.org:2612.18323v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18323v1 Announce Type: new  Abstract: Building reliable mobile GUI agents for real-world deployment requires not only strong model capabilities but also continuous adaptation to evolving application environments and execution requirements. We present ColorGUI, a produc
+
+### Beyond Outcome: Trajectory-Driven Prompt Optimization via Multi-Dimensional Rewards
+- **ArXiv ID:** [oai:arXiv.org:2612.18356v1](oai:arXiv.org:2612.18356v1)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18356v1 Announce Type: new  Abstract: Automatic Prompt Optimization (APO) aims to improve the capabilities of Large Language Models (LLMs), yet existing methods remain limited by their result-oriented nature. Training-free approaches often converge to suboptimal prompt
+
+### MeTeoR++: Parallel Materialisation of DatalogMTL Programs
+- **ArXiv ID:** [oai:arXiv.org:2612.18357v1](oai:arXiv.org:2612.18357v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18357v1 Announce Type: new  Abstract: DatalogMTL combines Datalog with metric temporal logic (MTL) and enables expressive reasoning over temporal data. Several approaches have already been developed for DatalogMTL reasoning.
+
+### Translating Research to Slides: Audience-Grounded Presentation Generation via Verifiable Transduction Graphs
+- **ArXiv ID:** [oai:arXiv.org:2612.18405v1](oai:arXiv.org:2612.18405v1)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.18405v1 Announce Type: new  Abstract: Generating a scientific talk from a paper is a constrained translation problem. One shared deck must serve listeners with different knowledge and goals while preserving evidence, required conditions, and claim scope.
+
+### AuscultSafe: Learning When Not to Answer in Medical Audio-Language Models
+- **ArXiv ID:** [oai:arXiv.org:2612.18411v1](oai:arXiv.org:2612.18411v1) [[GitHub]](https://github.com/mtilerisoy/AuscultSafe)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18411v1 Announce Type: new  Abstract: As audio-language models move from classification toward open-ended clinical text generation, reliability becomes central: a system must not only produce an answer, but also judge whether that answer can be trusted. We study this i
+
+### Learning Monitorable Specifications for Early Failure Detection via Robustness-Guided Memetic Search
+- **ArXiv ID:** [oai:arXiv.org:2612.18518v1](oai:arXiv.org:2612.18518v1)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.18518v1 Announce Type: new  Abstract: Early failure detection aims at identifying precursors of system failures early enough to enable corrective intervention. One promising approach is to learn interpretable temporal logic specifications from historical system traces 
+
+### MDO: A File Format for Teaching LLMs to Define a Design Space
+- **ArXiv ID:** [oai:arXiv.org:2612.18582v1](oai:arXiv.org:2612.18582v1) [[GitHub]](https://github.com/axiomfab/mdo)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18582v1 Announce Type: new  Abstract: Large language models (LLMs) readily draft technical specifications and creative scripts in Markdown, yet autoregressive generation favors immediate commitment. On open-ended prompts, an LLM silently collapses unspoken trade-offs i
+
+### ELDA: Repair-Free Autoregressive Generation of Gate-Level Circuit Graphs via Endpoint-Level Demand Assignment
+- **ArXiv ID:** [oai:arXiv.org:2612.18592v1](oai:arXiv.org:2612.18592v1)
+- **Architecture:** `Diffusion Model` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18592v1 Announce Type: new  Abstract: AI-assisted circuit design increasingly relies on large-scale, verifiable gate-level data. Register-transfer-level (RTL) generation methods produce behavioral descriptions that must undergo logic synthesis and technology mapping to
+
+### How Far Can Draft Trees Go? Establishing and Approaching the Throughput Oracle in Speculative Decoding
+- **ArXiv ID:** [oai:arXiv.org:2612.18604v1](oai:arXiv.org:2612.18604v1)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18604v1 Announce Type: new  Abstract: Speculative decoding accelerates autoregressive language models by verifying draft tokens in parallel, while tree-based variants further expose multiple candidate continuations to the target model. Existing tree-construction method
+
+### RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement
+- **ArXiv ID:** [oai:arXiv.org:2612.18769v1](oai:arXiv.org:2612.18769v1) [[GitHub]](https://github.com/hypervolve-ai/rsi-compass)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.18769v1 Announce Type: new  Abstract: Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field. As frontie
+
+### A Transformer-Based Architecture for Reinforcement Learning in Tales of Tribute
+- **ArXiv ID:** [oai:arXiv.org:2612.18784v1](oai:arXiv.org:2612.18784v1)
+- **Architecture:** `Transformer` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.18784v1 Announce Type: new  Abstract: Collectible Card Games (CCGs) are challenging environments for Artificial Intelligence due to hidden information, stochastic card draws, large action spaces, and long-term strategic dependencies. This paper presents the reinforceme
+
+### Dual-View Temporal-Spectral-Spatial Coupling with Logit-Level Fusion for MI-EEG Decoding
+- **ArXiv ID:** [oai:arXiv.org:2612.18861v1](oai:arXiv.org:2612.18861v1)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18861v1 Announce Type: new  Abstract: Modern EEG decoders increasingly exploit complementary temporal, spectral, and spatial representations of neural activity, particularly in motor imagery (MI) EEG studies. Yet existing multi-view approaches typically integrate these
+
+### Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction
+- **ArXiv ID:** [oai:arXiv.org:2612.11173v1](oai:arXiv.org:2612.11173v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.11173v1 Announce Type: cross  Abstract: Accelerating materials discovery requires fast classifiers that combine broad chemical intuition with 3D structural awareness and trustworthy uncertainty estimates. Multimodal and generative large language models (LLMs) bring tra
+
+### RAGNMP: Leveraging Elimination Tree to Accelerate RAG with Near-Memory Processing
+- **ArXiv ID:** [oai:arXiv.org:2612.17376v1](oai:arXiv.org:2612.17376v1)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.17376v1 Announce Type: cross  Abstract: Retrieval-Augmented Generation (RAG) enhances Large Language Models (LLMs) by integrating information retrieval from knowledge databases, significantly improving the generated results' accuracy, relevance, and contextual richness
+
+### DASC-SQL: Difficulty-aware and Structure-controllable Approach for Efficient Text-to-SQL Data Synthesis
+- **ArXiv ID:** [oai:arXiv.org:2612.17377v1](oai:arXiv.org:2612.17377v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.17377v1 Announce Type: cross  Abstract: Text-to-SQL translates natural language questions into executable SQL queries, democratizing database access for non-technical users. To address the scarcity of high-quality training data, existing synthesis methods pursue massiv
+
+### TinyML: Applications, Algorithms, Co-design and Implementations
+- **ArXiv ID:** [oai:arXiv.org:2612.17399v1](oai:arXiv.org:2612.17399v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.17399v1 Announce Type: cross  Abstract: Tiny Machine Learning (TinyML) is a subset of Machine Learning (ML) application deployment where design focus is placed on transitioning memory and compute intensive ML models, typically trained on the cloud in large data-centres
+
+### The Fabric of Opinion: How Interdependent Attitudes Constrain Worldviews, Predict Behavior, and Evolve Over Time
+- **ArXiv ID:** [oai:arXiv.org:2612.17401v1](oai:arXiv.org:2612.17401v1)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.17401v1 Announce Type: cross  Abstract: How tightly do people's opinions constrain one another across domains, and does this constraint structure evolve in ways that predict collective outcomes? We estimate the full web of interdependence among thousands of survey item
+
+### Operational HPC lessons learnt training the Tessera geospatial foundation model series
+- **ArXiv ID:** [oai:arXiv.org:2612.17421v1](oai:arXiv.org:2612.17421v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.17421v1 Announce Type: cross  Abstract: Tessera is a pixel-wise Earth-observation foundation model that fuses irregular satellite optical and radar time series into a single annual embedding\footnote{An ``embedding'' is a compact numerical description of surface state.
+
+### FitKV: Fitting the KV Cache Budget to Each Inputfor Long Context Inference
+- **ArXiv ID:** [oai:arXiv.org:2612.17470v1](oai:arXiv.org:2612.17470v1) [[GitHub]](https://github.com/paultrust26/FitKV)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.17470v1 Announce Type: cross  Abstract: The key value (KV) cache of a large language model (LLM) dominates memory in long context inference. Eviction methods shrink it by keeping the same number of tokens for every input, although how much an input needs varies widely.
+
+### CaLM: A Couinaud-aware Liver Model via Global-Regional Factorization and Multi-Landmark Perihepatic Control
+- **ArXiv ID:** [oai:arXiv.org:2612.17501v1](oai:arXiv.org:2612.17501v1) [[GitHub]](https://github.com/MiliLab/CaLM)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.17501v1 Announce Type: cross  Abstract: Intraoperative guidance and robotic perception require an up-to-date model of the patient's entire liver, yet only part of its surface is typically observed during surgery. Inconsistent anatomical correspondence across patients m
+
+### GLSense: Continual WiFi Sensing under Activity and Domain Changes
+- **ArXiv ID:** [oai:arXiv.org:2612.17504v1](oai:arXiv.org:2612.17504v1)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.17504v1 Announce Type: cross  Abstract: WiFi sensing has emerged as an important sensing technology with broad applications in real-world scenarios. Practical deployments require models to adapt to intertwined activity and domain changes, which may occur simultaneously
+
+### From Performance to Decision: Evaluation, Not Architecture, Drives Virtual-Screening Conclusions
+- **ArXiv ID:** [oai:arXiv.org:2612.17675v1](oai:arXiv.org:2612.17675v1)
+- **Architecture:** `Transformer` | **Benchmarks:** `MATH, ARC`
+- **TL;DR:** arXiv:2612.17675v1 Announce Type: cross  Abstract: Machine-learning virtual screening is routinely judged by accuracy and ROC-AUC on randomly split data, producing two recurring narratives: that deep learning outperforms simple baselines, and that severe class imbalance makes scr
+
+### Depth Without Composition: Why Pretrained Looped Language Models Fail Latent Two-Hop Reasoning
+- **ArXiv ID:** [oai:arXiv.org:2612.17704v1](oai:arXiv.org:2612.17704v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.17704v1 Announce Type: cross  Abstract: Dense language models frequently store two related atomic facts yet fail to combine them within a single forward pass, a discrepancy termed the compositionality gap. A prominent mechanistic hypothesis attributes this failure to i
+
+### The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient
+- **ArXiv ID:** [oai:arXiv.org:2612.17722v1](oai:arXiv.org:2612.17722v1) [[GitHub]](https://github.com/MasterZhou1/posttrain-arithmetic)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.17722v1 Announce Type: cross  Abstract: Post-training pipelines chain supervised fine-tuning (SFT), reinforcement learning with verifiable rewards (RLVR), and on-policy distillation (OPD), yet how an update learned along one trajectory composes with a model advancing a
+
+### BodyFutures: Predictive Interoception for Preserving Future Action Capacity Under Self-Induced Degradation
+- **ArXiv ID:** [oai:arXiv.org:2612.17733v1](oai:arXiv.org:2612.17733v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.17733v1 Announce Type: cross  Abstract: Robots do not remain the same as they act. Sustained effort heats motors, depletes energy, accumulates damage, and can gradually reduce the physical action delivered by the same command.
+
+### Diagnosing and Mitigating Uneven Response-Space Recovery in Yeast Gene-Deletion Phenotype Prediction
+- **ArXiv ID:** [oai:arXiv.org:2612.17759v1](oai:arXiv.org:2612.17759v1) [[GitHub]](https://github.com/uta-smile/RSER)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.17759v1 Announce Type: cross  Abstract: Predicting the condition-specific phenotypic effects of gene deletions in yeast is a central task in functional genomics for characterizing gene function and prioritizing unmeasured perturbations. However, these prediction tasks 
+
+### Premix: Towards Optimal Caching for Hybrid LLM Serving
+- **ArXiv ID:** [oai:arXiv.org:2612.17776v1](oai:arXiv.org:2612.17776v1)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.17776v1 Announce Type: cross  Abstract: Prefix caching is essential for serving agentic workloads, yet it remains inefficient for hybrid LLMs, which combine standard attention with linear or sliding-window attention. Reusing a prefix requires the caches of all layers, 
+
+### Dual-Stream Text-Guided Generation for Paired Radiographs and Segmentation Masks in Low-Data Settings
+- **ArXiv ID:** [oai:arXiv.org:2612.17833v1](oai:arXiv.org:2612.17833v1)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.17833v1 Announce Type: cross  Abstract: Multimodal learning has advanced medical image segmentation by leveraging textual descriptions to provide semantic context beyond image appearance. Vision-language segmentation models typically require aligned text-image-mask tri
+
+### ReCaP: Resumable Code as Policy with On-Demand LLM Recovery
+- **ArXiv ID:** [oai:arXiv.org:2612.17848v1](oai:arXiv.org:2612.17848v1)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.17848v1 Announce Type: cross  Abstract: Current paradigms for robotic manipulation impose a fundamental scaling bottleneck: embedding large language models (LLMs) directly in the control loop provides strong fault resilience, yet ties inference cost linearly to routine
+
+### CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation
+- **ArXiv ID:** [oai:arXiv.org:2612.17860v1](oai:arXiv.org:2612.17860v1)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.17860v1 Announce Type: cross  Abstract: Agentic medication recommendation with small language models requires system support to execute actions reliably and use evidence effectively. We develop CHARMED, an EHR-based pipeline combining small-model planning and selection
+
+### From Pretext Tasks to Clinical Scores: Investigating Self-Supervised Representation Transfer for Fazekas Score Prediction
+- **ArXiv ID:** [oai:arXiv.org:2612.17881v1](oai:arXiv.org:2612.17881v1)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.17881v1 Announce Type: cross  Abstract: Self-supervised learning (SSL) reduces reliance on labeled medical imaging data. We investigate domain-specific and general-purpose SSL pretraining for periventricular white matter hyperintensity Fazekas score prediction.
+
+### HiBranch: Hierarchical Implicit Representations for Anatomical Tree Modeling
+- **ArXiv ID:** [oai:arXiv.org:2612.17931v1](oai:arXiv.org:2612.17931v1)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.17931v1 Announce Type: cross  Abstract: Compact representations of anatomical trees must preserve thin branches and luminal detail while keeping their structural variables accessible for generation and control. We introduce HiBranch, a hierarchical implicit neural repr
+
+### Sample-Wise Optimisation Geometry for Discovering Domain Specialists Around Pretrained Models
+- **ArXiv ID:** [oai:arXiv.org:2612.18021v1](oai:arXiv.org:2612.18021v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `MATH, ARC`
+- **TL;DR:** arXiv:2612.18021v1 Announce Type: cross  Abstract: Adapting pretrained models to specialised tasks typically relies on fine-tuning or post-training, while recent alternatives explore local weight perturbations to discover task-specific variants. However, such exploration is large
+
+### Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice
+- **ArXiv ID:** [oai:arXiv.org:2612.18043v1](oai:arXiv.org:2612.18043v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18043v1 Announce Type: cross  Abstract: Precision assembly can leave parts tilted or partially seated even when visual observations suggest success. Learning to recover requires practice that captures these physical failures and adapts to the robot's changing capabilit
+
+### Benchmarking Agentic Protein Design across Model Development and Candidate Screening
+- **ArXiv ID:** [oai:arXiv.org:2612.18048v1](oai:arXiv.org:2612.18048v1)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18048v1 Announce Type: cross  Abstract: Building a specialized protein design model and deciding which candidates to test are distinct capabilities. We introduce the Protein Design Benchmark (PDBench) to evaluate them separately.
+
+### CEMA: Cross-Entity Multimodal Alignment for Local-Life Note Retrieval at AMAP
+- **ArXiv ID:** [oai:arXiv.org:2612.18101v1](oai:arXiv.org:2612.18101v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18101v1 Announce Type: cross  Abstract: On mobility and local-service platforms such as AMAP, user-generated photo-and-text notes, physical points of interest, or POIs, and in-store products reflect coupled facets of the same local-life intent. Yet existing retrieval r
+
+### NEST: A Large-Scale Benchmark for Predicting fMRI in Native Anatomy from EEG and Structural MRI
+- **ArXiv ID:** [oai:arXiv.org:2612.18127v1](oai:arXiv.org:2612.18127v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18127v1 Announce Type: cross  Abstract: Predicting functional MRI (fMRI) from non-invasive electrophysiology (EEG) could enable cost-effective, high-resolution brain imaging, yet existing benchmarks omit subject-specific anatomies and rely on small cohorts that include
+
+### Multi-Candidate Verbalization as a Reactive Measurement Instrument: Taxonomy, Reconciliation, and Bounds under Homogenization and Knowledge Collapse
+- **ArXiv ID:** [oai:arXiv.org:2612.18153v1](oai:arXiv.org:2612.18153v1) [[GitHub]](https://github.com/asj252/llm-judgment-studies)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `MATH`
+- **TL;DR:** arXiv:2612.18153v1 Announce Type: cross  Abstract: Post-training alignment reduces per-prompt output diversity and concentrates generations on canonical modes, while tightening cross-document information-density dispersion even as pretraining drives within-text uniformity; separa
+
+### CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks
+- **ArXiv ID:** [oai:arXiv.org:2612.18192v1](oai:arXiv.org:2612.18192v1) [[GitHub]](https://github.com/PKU-VaLuE-Lab/CoGrow)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18192v1 Announce Type: cross  Abstract: To solve long-horizon tasks, agentic approaches often leverage a high-level planner powered by a large pretrained model. The planner decomposes a task into skills and invokes low-level controllers to execute them.
+
+### EvaMM: Relational Evidence Access in Multimodal Memory for Long-Video Reasoning
+- **ArXiv ID:** [oai:arXiv.org:2612.18196v1](oai:arXiv.org:2612.18196v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.18196v1 Announce Type: cross  Abstract: Long-video reasoning requires locating specific details in extensive video content, where important moments can be buried among similar recurring activities. Distinguishing and interpreting these details often depends on related 
+
+### ObsOcc: Observation-Structured Gaussian Occupancy for Embodied Scenes
+- **ArXiv ID:** [oai:arXiv.org:2612.18211v1](oai:arXiv.org:2612.18211v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18211v1 Announce Type: cross  Abstract: Semantic occupancy prediction enables embodied agents to build 3D scene representations by integrating single-frame predictions into a streaming map. Existing ray-based Gaussian methods use rays for candidate sampling before inde
+
+### ProtoQPM: General, Backbone-Aligned Prototypes for Globally Interpretable Image Classification
+- **ArXiv ID:** [oai:arXiv.org:2612.18322v1](oai:arXiv.org:2612.18322v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `ImageNet`
+- **TL;DR:** arXiv:2612.18322v1 Announce Type: cross  Abstract: Vision foundation models, such as the DINO family, are strong feature extractors, yet simple classifiers built on top of them remain hard to interpret. Prototype-based classifiers offer a path to interpretability, but they often 
+
+### SituFit: Reasoning about Relative Object Suitability under Task, State, and Relation Changes
+- **ArXiv ID:** [oai:arXiv.org:2612.18333v1](oai:arXiv.org:2612.18333v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18333v1 Announce Type: cross  Abstract: Choosing an object for a task takes more than knowing what it can do. Its state and relations to nearby objects also decide whether it is ready to use.
+
+### QiMeng-KernelAgent: Closing the Feedback-Action Loop for High-Performance Kernel Generation
+- **ArXiv ID:** [oai:arXiv.org:2612.18369v1](oai:arXiv.org:2612.18369v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18369v1 Announce Type: cross  Abstract: High-performance GPU kernels are critical to modern AI systems, yet their development traditionally requires substantial hardware expertise. Recent large language model (LLM) agents can generate, validate, and optimize kernels us
+
+### Discrete Weight Updates for Extreme Low-Bit Training without Master Weights
+- **ArXiv ID:** [oai:arXiv.org:2612.18371v1](oai:arXiv.org:2612.18371v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18371v1 Announce Type: cross  Abstract: Memory consumption has become a major bottleneck for training and deploying large models. Although models with binary and ternary weights can offer large memory savings at inference, their updates still rely on full-precision mas
+
+### Coordinating RL Agents through Scalable Inference-Time Search
+- **ArXiv ID:** [oai:arXiv.org:2612.18577v1](oai:arXiv.org:2612.18577v1)
+- **Architecture:** `Reinforcement Learning` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.18577v1 Announce Type: cross  Abstract: Multi-Agent Reinforcement Learning (MARL) is a powerful approach to large-scale systems control, such as power grids and traffic networks, where dozens to hundreds of agents must coordinate effectively. Furthermore, such systems 
+
+### DECODE: Decoupling Unpredictable Content from Drift in Self-Distillation for Long Autoregressive Video Generation
+- **ArXiv ID:** [oai:arXiv.org:2612.18615v1](oai:arXiv.org:2612.18615v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18615v1 Announce Type: cross  Abstract: Autoregressive (AR) video generation, with its streaming and interactive nature, has become a key building block for world models, game engines, and virtual companions, but suffers from severe drift as errors accumulate over long
+
+### GUTooth: 3D Teeth Segmentation via Geometric Unwrapping
+- **ArXiv ID:** [oai:arXiv.org:2612.18635v1](oai:arXiv.org:2612.18635v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.18635v1 Announce Type: cross  Abstract: Accurate 3D tooth segmentation can support orthodontic assessment and digital treatment planning. However, balancing full-arch context, fine boundary details, and computational cost remains challenging for direct 3D and multi-vie
+
+### Photometric Stereo Prior Boosted Sparse Multi-View Stereo
+- **ArXiv ID:** [oai:arXiv.org:2612.18683v1](oai:arXiv.org:2612.18683v1) [[GitHub]](https://github.com/jeromezjl/icip2026)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18683v1 Announce Type: cross  Abstract: Sparse multi-view stereo (MVS) often suffers from severe artifacts due to the limited number of viewpoints. In contrast, multi-view photometric stereo (MVPS) can recover detailed surface geometry under sparse views by exploiting 
+
+### Beyond Multiple Proxies: Bivariate Latent Causal Discovery from Mixed Data
+- **ArXiv ID:** [oai:arXiv.org:2612.18746v1](oai:arXiv.org:2612.18746v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18746v1 Announce Type: cross  Abstract: Identifying the causal direction between continuous latent variables from purely observational data is a fundamental challenge, particularly in the regime of bivariate mixed data where conventional multi-proxy identifiability con
+
+### AI-enhanced sampling efficiency in sample-based quantum diagonalization for Hamiltonian simulations demonstrated on a large-scale molecule dataset
+- **ArXiv ID:** [oai:arXiv.org:2612.18880v1](oai:arXiv.org:2612.18880v1)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.18880v1 Announce Type: cross  Abstract: Strongly correlated molecules, such as transition-metal complexes, remain a core challenge for computational chemistry, often pushing classical electronic-structure methods beyond their practical limits. Quantum-centric supercomp
+
+### TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection
+- **ArXiv ID:** [oai:arXiv.org:2612.18922v1](oai:arXiv.org:2612.18922v1) [[GitHub]](https://github.com/LangShiyun/TRACER)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.18922v1 Announce Type: cross  Abstract: Recent advances in image generation and editing have led to increasingly diverse and realistic image forgeries, making reliable detection more challenging. However, existing forensic methods are typically designed for specific fo
+
+### PLAMI: Efficient Robot Agents for Long-Horizon Manipulation
+- **ArXiv ID:** [oai:arXiv.org:2612.19034v1](oai:arXiv.org:2612.19034v1)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.19034v1 Announce Type: cross  Abstract: Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet dire
+
+### GREAT-EER: Graph Edge Attention Network for Emergency Evacuation Responses
+- **ArXiv ID:** [oai:arXiv.org:2602.14676v2](oai:arXiv.org:2602.14676v2)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2602.14676v2 Announce Type: replace  Abstract: Emergencies requiring the evacuation of urban areas can arise from man-made causes or natural disasters, the latter becoming more frequent due to climate change, making fast methods to develop evacuation plans important. We for
+
+### DiffGHOST: Diffusion based Generative Hedged Oblivious Synthetic Trajectories
+- **ArXiv ID:** [oai:arXiv.org:2605.10647v2](oai:arXiv.org:2605.10647v2)
+- **Architecture:** `Diffusion Model` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2605.10647v2 Announce Type: replace  Abstract: Trajectories provide valuable insights for a wide range of applications but contain sensitive personal information. While synthetic trajectory generation has emerged as a valuable option to protect individuals, state-of-the-art
+
+### RELIC: Revealed Principles for Learning Interpretable Composable Skills in Multi-Agent Planning
+- **ArXiv ID:** [oai:arXiv.org:2607.16745v3](oai:arXiv.org:2607.16745v3)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2607.16745v3 Announce Type: replace  Abstract: Multi-agent planning becomes substantially harder when agents must improve specialized decision-making skills while keeping their executable implementations private. This setting arises when independently developed agents expos
+
+### SheetCompass: Hierarchical Relation Graphs for Agentic Spreadsheet Reasoning
+- **ArXiv ID:** [oai:arXiv.org:2608.14452v2](oai:arXiv.org:2608.14452v2)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2608.14452v2 Announce Type: replace  Abstract: Spreadsheets are widely used to organize, analyze, and manipulate semi-structured data in real-world scenarios. However, automated spreadsheet reasoning remains a long-standing challenge for large language models (LLMs).
+
+### Agentic AI uncovers conserved cross-tissue protein co-abundance programs inaccessible to single-dataset analysis
+- **ArXiv ID:** [oai:arXiv.org:2608.28990v3](oai:arXiv.org:2608.28990v3) [[GitHub]](https://github.com/jacob20030316-crypto/Protein_Co_Abundance_Agent)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2608.28990v3 Announce Type: replace  Abstract: Protein co-abundance clusters preserved across tissues can nominate shared disease mechanisms and therapeutic targets, particularly where proteins implicated in organ-confined diseases converge in other tissues. Yet cross-tissu
+
+### Multi-agent Scaling Across Disjunctive and Compensatory Tasks
+- **ArXiv ID:** [oai:arXiv.org:2609.31563v2](oai:arXiv.org:2609.31563v2)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2609.31563v2 Announce Type: replace  Abstract: Multi-agent LLM systems are often expected to improve as team size increases, yet the scaling behavior may depend on task structure. Our central contribution is to introduce Steiner's taxonomy of group tasks as a framework for 
+
+### Beyond Behavioral Accuracy: Evaluating Individual-Level Fidelity in LLM Investor Simulation
+- **ArXiv ID:** [oai:arXiv.org:2610.26524v3](oai:arXiv.org:2610.26524v3)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2610.26524v3 Announce Type: replace  Abstract: Large language models (LLMs) are increasingly used as user simulators, but can they faithfully reproduce an individual's behavior and decision logic over time? We investigate this question in a longitudinal paper-trading study 
+
+### Bidirectional Centered Score Matching for Discrete Diffusion Distillation
+- **ArXiv ID:** [oai:arXiv.org:2611.04279v3](oai:arXiv.org:2611.04279v3) [[GitHub]](https://github.com/fudan-generative-vision/BCSM)
+- **Architecture:** `Diffusion Model` | **Benchmarks:** `HumanEval, MATH`
+- **TL;DR:** arXiv:2611.04279v3 Announce Type: replace  Abstract: Discrete diffusion models with parallel decoding are often distilled using token-wise KL objectives. Although token-wise KL exactly matches the corresponding product-form block distributions, its probability-space optimization 
+
+### Similarity Is Not Recurrence: Occupancy Routing for Continual Offline Navigation
+- **ArXiv ID:** [oai:arXiv.org:2612.05201v2](oai:arXiv.org:2612.05201v2)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.05201v2 Announce Type: replace  Abstract: Continual offline reinforcement learning needs to address whether an incoming dataset should reuse protected policy capacity or receive a new allocation, without online interaction or trajectory replay. Behavioral affinity can 
+
+### USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education
+- **ArXiv ID:** [oai:arXiv.org:2612.06141v3](oai:arXiv.org:2612.06141v3)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `MMLU, HumanEval`
+- **TL;DR:** arXiv:2612.06141v3 Announce Type: replace  Abstract: Universities face growing demand for generative AI while managing constraints in GPU capacity, service governance, and model integration. We present USC AIHub, a university-hosted generative AI service integrating Open WebUI, L
+
+### PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution
+- **ArXiv ID:** [oai:arXiv.org:2612.06903v2](oai:arXiv.org:2612.06903v2) [[GitHub]](https://github.com/OpenCausaLab/PAIRS)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.06903v2 Announce Type: replace  Abstract: Action-conditioned world models (AWMs) are essential for model-based planning, yet environment dynamics often shift at deployment time. Existing test-time adaptation methods accumulate past observational transitions to recalibr
+
+### ResearchWorld: Evaluating and Improving AI Research Agents
+- **ArXiv ID:** [oai:arXiv.org:2612.09905v3](oai:arXiv.org:2612.09905v3)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.09905v3 Announce Type: replace  Abstract: Coding agents increasingly automate research, yet current systems bind them into fixed pipelines, leaving open how to evaluate or improve individual steps. We propose RESEARCHWORLD, an environment that models each study as a pe
+
+### MaxSail: Navigating the Sea of Web Information with Agentic Search
+- **ArXiv ID:** [oai:arXiv.org:2612.12367v2](oai:arXiv.org:2612.12367v2)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.12367v2 Announce Type: replace  Abstract: We present MaxSail, an agentic search system for sustained, evidence-grounded open-web research. MaxSail combines capability-oriented mid-training with post-training on challenging, verifiable tasks built through answer-first k
+
+### Divided Attention: Unsupervised Multi-Object Discovery with Contextually Separated Slots
+- **ArXiv ID:** [oai:arXiv.org:2304.01430v4](oai:arXiv.org:2304.01430v4)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `ImageNet, ARC`
+- **TL;DR:** arXiv:2304.01430v4 Announce Type: replace-cross  Abstract: We investigate the emergence of objects in visual perception in the absence of any semantic annotation. The resulting model has received no supervision, does not use any pre-trained features, and yet it can segment the do
+
+### Neural Network Acceleration on MPSoC board: Integrating SLAC's SNL and Auto-SNL
+- **ArXiv ID:** [oai:arXiv.org:2508.21739v2](oai:arXiv.org:2508.21739v2)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2508.21739v2 Announce Type: replace-cross  Abstract: The LCLS-II Free Electron Laser (FEL) will generate X-ray pulses for beamline experiments at rates of up to 1~MHz, with detectors producing data throughputs exceeding 1 TB/s. Managing such massive data streams presents si
+
+### MONA: Model-Oriented iNstruction Data Curation via Latent Capability Analysis
+- **ArXiv ID:** [oai:arXiv.org:2510.00040v3](oai:arXiv.org:2510.00040v3)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2510.00040v3 Announce Type: replace-cross  Abstract: Multimodal instruction datasets are commonly curated using task labels, embedding similarity, or sample-level influence scores. However, these externally defined criteria do not necessarily reflect how a vision-language m
+
+### Multimodal Continual Learning with MLLMs from Multi-scenario Perspectives
+- **ArXiv ID:** [oai:arXiv.org:2511.18507v4](oai:arXiv.org:2511.18507v4)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2511.18507v4 Announce Type: replace-cross  Abstract: Multimodal large language models (MLLMs) deployed on devices face a visual continual learning problem where visual evidence shifts with scenarios and viewpoints, yet old visual skills must remain reliable without storing 
+
+### VQQA: An Agentic Approach for Video Evaluation and Quality Improvement
+- **ArXiv ID:** [oai:arXiv.org:2603.12310v2](oai:arXiv.org:2603.12310v2)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2603.12310v2 Announce Type: replace-cross  Abstract: Despite rapid advancements in video generation models, aligning their outputs with complex user intent remains challenging. Existing test-time optimization methods are typically either computationally expensive or require
+
+### A Sociolinguistic Analysis of Automatic Speech Recognition Bias in Newcastle English
+- **ArXiv ID:** [oai:arXiv.org:2603.24549v3](oai:arXiv.org:2603.24549v3)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2603.24549v3 Announce Type: replace-cross  Abstract: Automatic Speech Recognition (ASR) systems are widely used in everyday communication, education, healthcare, and industry, yet their performance remains uneven across speakers, particularly when dialectal variation diverg
+
+### LAST: Leveraging Tools as Hints to Enhance Spatial Reasoning for Multimodal Large Language Models
+- **ArXiv ID:** [oai:arXiv.org:2604.09712v2](oai:arXiv.org:2604.09712v2)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2604.09712v2 Announce Type: replace-cross  Abstract: Spatial reasoning is a cornerstone capability for intelligent systems to perceive and interact with the physical world. However, multimodal large language models (MLLMs) frequently suffer from hallucinations and imprecisi
+
+### VITA-QinYu: Expressive Spoken Language Model for Role-Playing and Singing
+- **ArXiv ID:** [oai:arXiv.org:2605.06765v2](oai:arXiv.org:2605.06765v2)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2605.06765v2 Announce Type: replace-cross  Abstract: Human speech conveys expressiveness beyond linguistic content, including personality, mood, or performance elements, such as a comforting tone or humming a song, which we formalize as role-playing and singing. We present 
+
+### APCD: Adaptive Path-Contrastive Decoding for Reliable Large Language Model Generation
+- **ArXiv ID:** [oai:arXiv.org:2605.09492v4](oai:arXiv.org:2605.09492v4) [[GitHub]](https://github.com/zty-king/APCD)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2605.09492v4 Announce Type: replace-cross  Abstract: Reliable text generation is critical for deploying large language models (LLMs) in real-world applications, particularly in high-stakes domains such as medicine. To improve factual reliability, various inference-time meth
+
+### Differentially Private Preference Data Synthesis for Large Language Model Alignment
+- **ArXiv ID:** [oai:arXiv.org:2605.30808v2](oai:arXiv.org:2605.30808v2) [[GitHub]](https://github.com/gfengyu/Differentially-Private-Preference-Data-Synthesis)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2605.30808v2 Announce Type: replace-cross  Abstract: Preference alignment is a crucial post-training step for large language models (LLMs) to ensure their outputs align with human values. However, post-training on real human preference data raises privacy concerns, as these
+
+### Metacognition in LLMs: Foundations, Progress, and Opportunities
+- **ArXiv ID:** [oai:arXiv.org:2607.11881v2](oai:arXiv.org:2607.11881v2) [[GitHub]](https://github.com/yale-nlp/LLM-Metacognition)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2607.11881v2 Announce Type: replace-cross  Abstract: Metacognition is a foundational component of intelligence critical to effective learning, problem solving, decision-making, communication, and more. In recent years, it has become increasingly recognized as a cornerstone 
+
+### Theorem-Proving Agent over Abstract Syntax Tree
+- **ArXiv ID:** [oai:arXiv.org:2607.16372v4](oai:arXiv.org:2607.16372v4)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `MATH`
+- **TL;DR:** arXiv:2607.16372v4 Announce Type: replace-cross  Abstract: Interactive theorem proving (ITP) underpins program verification and formalized mathematics, but its manual effort limits scalability. LLM-based proof agents promise to ease this effort, but their heavy token consumption 
+
+### CVSD-Reg: Cross-Modal Visual Semantic Prior Distillation for Robust LiDAR Registration
+- **ArXiv ID:** [oai:arXiv.org:2608.19536v3](oai:arXiv.org:2608.19536v3)
+- **Architecture:** `Transformer` | **Benchmarks:** `MATH`
+- **TL;DR:** arXiv:2608.19536v3 Announce Type: replace-cross  Abstract: Learning-based global point cloud registration has achieved remarkable progress, yet its reliance on geometric representations makes existing methods sensitive to variations in point density, scan pattern, viewpoint, and 
+
+### K\=om\=e: 3D Self-Supervision at City Scale
+- **ArXiv ID:** [oai:arXiv.org:2608.29426v2](oai:arXiv.org:2608.29426v2)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2608.29426v2 Announce Type: replace-cross  Abstract: Reliable semantic representations derived from city-scale 3D models are increasingly important for urban analysis, infrastructure monitoring, autonomous systems, and heritage conservation. However, urban scenes of large s
+
+### Dual-Mode Low-Rank Learner with Bridge-Prototype Ensemble for Vision-Language Class-Incremental Learning
+- **ArXiv ID:** [oai:arXiv.org:2609.36759v2](oai:arXiv.org:2609.36759v2) [[GitHub]](https://github.com/chiyuan-IVIPLab/DuLBE)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2609.36759v2 Announce Type: replace-cross  Abstract: Benefiting from transferable visual-textual alignment, CLIP has been widely adopted for class-incremental learning (CIL). However, existing learners either repeatedly update components shared across tasks, leading to know
+
+### Equal CER, Unequal Damage: Severity-Weighted Character Error Rate for OCR
+- **ArXiv ID:** [oai:arXiv.org:2610.20461v2](oai:arXiv.org:2610.20461v2) [[GitHub]](https://github.com/nguyenx2t/semcer)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2610.20461v2 Announce Type: replace-cross  Abstract: Character Error Rate (CER), the standard metric for OCR and vision-language models (VLMs), charges a typo as much as a wrong name. We introduce semCER, which keeps CER's alignment and denominator and charges each grapheme
+
+### From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation
+- **ArXiv ID:** [oai:arXiv.org:2611.41578v4](oai:arXiv.org:2611.41578v4)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2611.41578v4 Announce Type: replace-cross  Abstract: Next Point-of-Interest (POI) recommendation is a fundamental task in location-based services. Recently, large language model (LLM)-based generative methods have shown promising progress.
+
+### RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers
+- **ArXiv ID:** [oai:arXiv.org:2612.05815v3](oai:arXiv.org:2612.05815v3)
+- **Architecture:** `Mixture of Experts (MoE)` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.05815v3 Announce Type: replace-cross  Abstract: In agent-driven Recursive Self-Improvement (RSI), coding agents iteratively probe, rewrite, and benchmark schedulers, caches, and GPU kernels on a live LLM serving engine every few minutes. Existing engines (vLLM, SGLang,
+
+### Improving the Improver: Does Recursive Harness Improvement Emerge in Web Search Agents?
+- **ArXiv ID:** [oai:arXiv.org:2612.14010v2](oai:arXiv.org:2612.14010v2)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.14010v2 Announce Type: replace-cross  Abstract: Recent advances in automatic harness optimization have enabled agents to improve not only their task-solving harnesses but also the mechanisms that improve them. However, whether autonomous evolution can achieve Recursive
+
+### RobotDLSS: Sim-to-Real Rendering from Reference Images
+- **ArXiv ID:** [oai:arXiv.org:2612.14021v2](oai:arXiv.org:2612.14021v2)
+- **Architecture:** `Diffusion Model` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.14021v2 Announce Type: replace-cross  Abstract: Simulation is fundamental to scaling robot learning, yet images rendered in simulation differ significantly from real images. This visual sim-to-real gap limits the use of simulated data.
+
+### MatScout: Evidence-Grounded Materials Property Extraction from Scientific Literature
+- **ArXiv ID:** [oai:arXiv.org:2612.16907v2](oai:arXiv.org:2612.16907v2)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `ARC`
+- **TL;DR:** arXiv:2612.16907v2 Announce Type: replace-cross  Abstract: We present MatScout, an evidence-grounded framework for retrieving and extracting quantitative materials properties from scientific literature. MatScout separates evidence acquisition, schema-guided extraction, aggregatio
+
+### SculptGS: Sculpting Gaussian Scene Edits into Refined Meshes
+- **ArXiv ID:** [oai:arXiv.org:2612.16913v2](oai:arXiv.org:2612.16913v2) [[GitHub]](https://github.com/fbzahwy/SculptGS)
+- **Architecture:** `Retrieval-Augmented Generation (RAG)` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.16913v2 Announce Type: replace-cross  Abstract: 3D scene editing enables users to modify existing 3D content through instructions, providing a convenient way to create 3D assets. Reconstructing edited scenes into refined meshes can further enhance visual realism in gam
+
+### Real-Time VLAs with World Model Foresight
+- **ArXiv ID:** [oai:arXiv.org:2612.17132v2](oai:arXiv.org:2612.17132v2)
+- **Architecture:** `Machine Learning` | **Benchmarks:** `Empirical Evaluation`
+- **TL;DR:** arXiv:2612.17132v2 Announce Type: replace-cross  Abstract: The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is stil
