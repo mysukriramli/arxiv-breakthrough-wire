@@ -1,9 +1,1690 @@
 {
   "metadata": {
-    "generated_at": "2027-01-01T19:58:24.641825+00:00",
-    "papers_scanned": 0,
-    "breakthroughs_identified": 0,
+    "generated_at": "2027-01-02T06:40:40.073250+00:00",
+    "papers_scanned": 334,
+    "breakthroughs_identified": 112,
     "schema_version": "1.0.0"
   },
-  "papers": []
+  "papers": [
+    {
+      "arxiv_id": "oai:arXiv.org:2612.49306v1",
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "authors": [
+        "AJ Carl P. Dy, Aivin V. Solatorio Olivier Dupriez, Rafael Macalaba, Mehmood Asghar"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.49306v1",
+      "is_breakthrough": false,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": true,
+      "github_url": "https://github.com/worldbank/ai4data",
+      "tldr_summary": "arXiv:2612.49306v1 Announce Type: new  Abstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fiel"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.49363v1",
+      "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+      "authors": [
+        "Agnik Saha, Valerie L. Shalin, Lane Peterson Fronczek, Yaman Kumar Singla, Esra Akbas, Ugur Kursuncu"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.49363v1",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.49363v1 Announce Type: new  Abstract: Scholarly research and professional practice often describe related phenomena using different vocabularies, limiting knowledge transfer between the two communities. We introduce AlignKG, an ontology-guided framework for constructin"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.49652v1",
+      "title": "Progress-Aware Action Generation and Selection for Web Agents",
+      "authors": [
+        "Joonhyun Jeong, Gilhyun Nam, Yeonsung Jung, Eunho Yang"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.49652v1",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/naver-ai/MAPLE",
+      "tldr_summary": "arXiv:2612.49652v1 Announce Type: new  Abstract: Despite recent advances in large language models, state-of-the-art web agents still suffer from high failure rates and lag behind human performance in diverse web environments. We attribute this limitation to greedy reasoning witho"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.49813v1",
+      "title": "Tikhonov Adapters: Backpropagation-Free Adaptation of Large Language Models via Self-Distillation",
+      "authors": [
+        "Yuan Peiwen, Zhu Changsheng, Wang Yuyi"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.49813v1",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.49813v1 Announce Type: new  Abstract: Backpropagation makes language model adaptation far costlier than inference in memory and data. Yet many tasks admit self-distillation, where two forward passes of a frozen model yield hidden-state supervision."
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.49854v1",
+      "title": "SingGuard-RSI: A Unified Policy-Adaptive Decision Guardrail with Co-Evolving Harness",
+      "authors": [
+        "Sibo Yi, Yuxiao Xiang, Huili Wang, Jianan Ma, Ruixiao Lin, Zhehao Zhou, Xinhao Deng, Jun Lan, Shiwen Cui, Changhua Meng, Weiqiang Wang"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.49854v1",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.49854v1 Announce Type: new  Abstract: As autonomous agents operate in increasingly complex environments where different safety policies govern their interactions with users and tools, guardrails must use the full interaction history available at each step to identify p"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.49873v1",
+      "title": "RegBench: Source-Grounded Benchmarks for Regulatory Cross-Reference Reasoning",
+      "authors": [
+        "Dayi Song, Yiqiao Tang, Zean Chen, Yifu Hou, Yixuan Dou, Xue Yu, Zitian Gong, Pengyu Chen, Jiawen Zou, Jianzhi Lu, Deming Ding, Xiang Zha, Xudong Xu, Chenxi Ma, Weimin Tan, Bo Yan"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.49873v1",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.49873v1 Announce Type: new  Abstract: Compliance work in regulated domains requires tracking cross-references across sections and applying the resulting chain to numeric or categorical decisions. Existing benchmarks test long-document retrieval, multi-hop QA and citati"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.50110v1",
+      "title": "FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery",
+      "authors": [
+        "Yewei Zhou, Xinru Wang, Yihua Teng, Xudong Xie, Linpeng Chen, Hao Chen, Shaojun Zhang, Guoliang Fan, Bin Zhang, Zhiwei Xu, Pengjie Ren"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.50110v1",
+      "is_breakthrough": false,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": true,
+      "github_url": "https://github.com/RoyZYWei/FD-ToolBench",
+      "tldr_summary": "arXiv:2612.50110v1 Announce Type: new  Abstract: Recent advances in speech models have enabled full-duplex voice agents to use external tools during ongoing conversations. As the dialogue continues, agents must make real-time decisions throughout the full lifecycle of tool callin"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.50156v1",
+      "title": "GROVE: Guiding Diverse Exploration for Autonomous Scientific Problem Solving",
+      "authors": [
+        "Ziyang Cheng, Fan Zhang, Zijing Liu, Hao Wang, Hong Cheng, Jeffrey Xu Yu, Yu Li"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.50156v1",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": true,
+      "github_url": "https://github.com/Misaka-N/GROVE",
+      "tldr_summary": "arXiv:2612.50156v1 Announce Type: new  Abstract: Autonomous research agents solve complex scientific tasks through iterative exploration to identify effective task-specific optimization strategies. However, despite structuring the research process via orchestration mechanisms suc"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.50182v1",
+      "title": "SecondLook: Post-Hoc Self-Verification of Radiology Reports Generated by Vision-Language Models",
+      "authors": [
+        "Shrinidhi Sridhar, Adinath Madhavrao Dukre, Imran Razzak"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.50182v1",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.50182v1 Announce Type: new  Abstract: Large vision-language models (LVLMs) often report findings unsupported by the reference report. Decoding methods counter this by contrasting the real and a perturbed image during generation, but we find this contrast is at chance a"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.50198v1",
+      "title": "Superhuman AI for real-world multiplayer poker",
+      "authors": [
+        "Boning Li, Longbo Huang"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.50198v1",
+      "is_breakthrough": false,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": true,
+      "github_url": "https://github.com/lbn187/AlphaBelief",
+      "tldr_summary": "arXiv:2612.50198v1 Announce Type: new  Abstract: Poker is a popular game and a long-standing artificial intelligence benchmark for imperfect-information games. Earlier systems defeated top professionals at multiplayer poker only at a fixed setting of stacks and rules, whereas rea"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.50890v1",
+      "title": "CAPRE: Counterfactual-Augmented Path-Based Reasoning for Extrapolative Link Prediction on Temporal Knowledge Graphs",
+      "authors": [
+        "Dang Huynh, Minh Khau, Thanh Le, Bac Le"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.50890v1",
+      "is_breakthrough": true,
+      "architecture_type": "Reinforcement Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.50890v1 Announce Type: new  Abstract: Temporal knowledge graphs have tremendous potential for applications, yet the approaches taken to perform link prediction on them continue to suffer from either degrading performance at distant timesteps for history-based interacti"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.51000v1",
+      "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+      "authors": [
+        "Haoran Luo, Yifan Zhu, Mohan Zhu, Kaiwen Xue, Fangyu Hao, Yu Feng, Luu Anh Tuan"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.51000v1",
+      "is_breakthrough": false,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/LHRLAB/SuperMem",
+      "tldr_summary": "arXiv:2612.51000v1 Announce Type: new  Abstract: Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergrap"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.51042v1",
+      "title": "Peacodec: Automatic Compressor Discovery with AI",
+      "authors": [
+        "Dongyin Hu, Mingmin Zhao"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.51042v1",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.51042v1 Announce Type: new  Abstract: Scalable learning for AI and sensing poses new challenges for efficient storage and transfer that existing approaches fail to fully address. We present Peacodec, an open-source tool with which AI agents automatically discover compr"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.51061v1",
+      "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+      "authors": [
+        "Lunjun Zhang, Jimmy Ba"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.51061v1",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.51061v1 Announce Type: new  Abstract: Humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. Video world models also improve with data, but store their knowledge in weights rather"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.51072v1",
+      "title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
+      "authors": [
+        "Achira Lin, Chao Zhang"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.51072v1",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.51072v1 Announce Type: new  Abstract: Long-term memory systems have moved well beyond single-step retrieval, yet the retriever remains virtually the only reusable component, leaving strong mechanisms across systems unable to work together. We propose RED, a framework p"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.51092v1",
+      "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+      "authors": [
+        "Haozheng Du, Emily Lu, Hangfeng He"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.51092v1",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.51092v1 Announce Type: new  Abstract: Agents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organization can violate the rules of an"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.49219v1",
+      "title": "XLoom: Weaving One Shared Transformer Through Encoder and Decoder for 0.1M-Parameter Crack Segmentation",
+      "authors": [
+        "Xin Xing, Zhexiao Xiong, Peng Jiang, Jong-Hoon Youn, Xiaomin Lin, Nathan Jacobs"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.49219v1",
+      "is_breakthrough": true,
+      "architecture_type": "Transformer",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.49219v1 Announce Type: cross  Abstract: Crack segmentation is essential for structural inspection and maintenance, and a classic application of efficient AI on resource-constrained edge devices. Recent methods use Mamba-based state space models (SSMs) to balance accura"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.49260v1",
+      "title": "Verifiable State-Machine Plans for Small Language Model Agents",
+      "authors": [
+        "Ahmed Elsheikh, Zachary Land, Ahmed Samir, Rem Collier, Omar Bayomie"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.49260v1",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.49260v1 Announce Type: cross  Abstract: Language-model agents usually perform tool calls sequentially. Each call appends to the context, and each decision is a new chance to err, with no way to inspect the agent's reasoning before it acts."
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.49308v1",
+      "title": "OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control",
+      "authors": [
+        "Zuojin Tang, Yunchuan Peng, Jingzhou You, Zeyu Guo, Yechi Liu, Renwen Cui, Siyi Lang, Feifan Luo, Haisen He, Tiancai Jiao, Yifan Bai, Xizhou Bu, Bin Liu, De Ma, Zhengqin Lai, Xinpan Meng, Haoyun Liu, Zihao Liu, Songlin Dong, De Cheng, Zhijie Kang, Hanqi Zhang, Chunsen Huang, Gangcheng Zhang, Xinyuan Chang, Zhiheng Ma, Gang Pan"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.49308v1",
+      "is_breakthrough": false,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/primotion-ai/OpenLAM",
+      "tldr_summary": "arXiv:2612.49308v1 Announce Type: cross  Abstract: Latent action models (LAMs) infer actions from visual changes between video frames, enabling robot learning from unlabeled video. We introduce OpenLAM, a family of foundation models that learn a shared latent action space across "
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.49340v1",
+      "title": "Spatial-as-Refinement: Gated Graph Operators over Strong Temporal Predictors for Scalable Spatio-Temporal Forecasting",
+      "authors": [
+        "Vinh Pham, Jevon Twitty, Shihao Yang, Jiecheng Lu"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.49340v1",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "MATH",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.49340v1 Announce Type: cross  Abstract: Graph-based spatio-temporal forecasters route information through a learned adjacency at every encoder layer, with graph operators as the substrate and temporal operators interleaved at every depth. We argue this convention is st"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.49345v1",
+      "title": "Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation",
+      "authors": [
+        "Jun Qin, Moustafa Alzantot, Zhen Lin, Chu-Cheng Lin, Yunting Song"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.49345v1",
+      "is_breakthrough": true,
+      "architecture_type": "Reinforcement Learning",
+      "claimed_benchmarks": "MATH",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.49345v1 Announce Type: cross  Abstract: Post-training for large language models (LLMs) usually relies on external supervision signals from stronger teacher models, reward models, or output verifiers. In this paper, we ask if a single model $\\pi_\\theta$ can drive its ow"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.49805v1",
+      "title": "Retrieval Is Not Enough: Rethinking Retrieval-Augmented Generation for Agentic High-Level Synthesis Optimization",
+      "authors": [
+        "Hao Yang, Yuchao Liao, Nan Wu"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.49805v1",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.49805v1 Announce Type: cross  Abstract: Retrieval-augmented generation (RAG) is increasingly explored for high-level synthesis (HLS) optimization, but existing approaches typically rely on fixed RAG pipelines without systematically examining how retrieval, generation, "
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.49871v1",
+      "title": "DLeap: Scaling Parallel Speculative Decoding via Conditional Context Retrieval",
+      "authors": [
+        "Hao-Cong Wu, Yu-Yang Qian, Song Yuan, Kunling He, Lanxiang Hu, Changyi Wan, Wuxun Xie, Daxin Jiang, Hao Zhang, Yibo Zhu, Peng Zhao"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.49871v1",
+      "is_breakthrough": true,
+      "architecture_type": "Mixture of Experts (MoE)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/LAMDA-effML/DLeap",
+      "tldr_summary": "arXiv:2612.49871v1 Announce Type: cross  Abstract: Speculative decoding faces a fundamental tension between drafting parallelism and inter-token causality. Autoregressive drafters preserve strong causality by conditioning each token on preceding ones at the cost of sequential lat"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.49913v1",
+      "title": "Awakening Verbalizer Forensics: Training-Free Readout Alignment for AI-Generated Image Detection in MLLMs",
+      "authors": [
+        "Changshuo Wang, Jiangming Wang, Ke-Yue Zhang, Mingyi Zhu, Taiping Yao, Shouhong Ding, Ran Yi, Lizhuang Ma"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.49913v1",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.49913v1 Announce Type: cross  Abstract: Multimodal large language models (MLLMs) show promise for AI-generated image detection, but existing approaches mainly fine-tune them with binary real/fake supervision that, even with explanatory objectives, easily overfits to tr"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.49971v1",
+      "title": "Discovering Sequential Color Encodings for Machine Map Reading through Vision-Language Model Feedback",
+      "authors": [
+        "Chengyun Zhou, Yonghe Sun, Hua Liao, Wenjia Xu, Kaichun Zhou, Mengjie Zhou, Weihua Dong, Zhiwei Wei"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.49971v1",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.49971v1 Announce Type: cross  Abstract: Cartographic color design has traditionally been guided by human visual perception, but as machines increasingly become map readers, whether they can guide color design for themselves remains unclear. Moving beyond evaluating pre"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.49986v1",
+      "title": "Remember What Matters: On-Demand Memory for Long-Horizon Robotic Manipulation",
+      "authors": [
+        "Yaoting Huang, Yifu Yuan, Yue Wang, Yutong Li, Shuoheng Zhang, Hongyao Tang, Pengyi Li, Yi Ma, Yan Zheng, Jiangye Hao"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.49986v1",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.49986v1 Announce Type: cross  Abstract: Memory is essential for long-horizon robotic manipulation: robots must remember task progress and retrieve historical visual details. The key lies in accurately associating the current task with relevant memory."
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.50057v1",
+      "title": "RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula",
+      "authors": [
+        "Rongkang Chen, Yuchen Kang, Ning Zhang, Yu Qiu, Chenhui Wang, Xiaoyu Yue, Lei Yi, Wenwei Zhang, Yixiao Ge"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.50057v1",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.50057v1 Announce Type: cross  Abstract: Improving the end-to-end task performance of robot-use agents requires scalable ways to learn from interactions. Simulation provides repeatable task execution and verifiable outcomes, so agents can expose weaknesses and learn fro"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.50087v1",
+      "title": "UniFlow-IAD: A Unified Multimodal Model for Industrial Anomaly Detection, Grounding, and Generation",
+      "authors": [
+        "Haoyu Zheng, Jiaqi Zhu, Wenqiao Zhang, Juncheng Li, Jun Xiao, Yueting Zhuang"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.50087v1",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.50087v1 Announce Type: cross  Abstract: A scratch interrupts the grain of wood. Finding the scratch and repairing it both require knowing how the grain should continue; deciding whether and where to intervene requires semantic understanding of the part."
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.50098v1",
+      "title": "Balancing Accuracy and Efficiency in Time Series Foundation Model Selection",
+      "authors": [
+        "Bilel Abderrahmane Benziane, Xavier Schepler"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.50098v1",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.50098v1 Announce Type: cross  Abstract: Time-series foundation models can produce accurate zero-shot forecasts, yet no individual model is best for all series. Approaches that choose or average the predictions of multiple such models yield even more accurate forecasts,"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.50161v1",
+      "title": "X-CEED: eXplainable CAM-based Entropy framework for joint Estimation and Detection",
+      "authors": [
+        "Yibeltal Abebaw Molla, Abdul Karim Gizzini, Yahia Medjahdi, Ahmed Meddahi"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.50161v1",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.50161v1 Announce Type: cross  Abstract: Deep Learning (DL) has emerged as a promising paradigm for wireless receivers, enabling Joint Channel Estimation and Signal Detection (JCESD) with superior performance over conventional methods. However, their black-box nature an"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.50281v1",
+      "title": "Procedo: Learning Process References from Passing Runs to Evaluate Computer-Use Agents",
+      "authors": [
+        "Reshabh K Sharma, Gaurav Mittal, Yu Hu"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.50281v1",
+      "is_breakthrough": false,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/reSHARMA/Procedo",
+      "tldr_summary": "arXiv:2612.50281v1 Announce Type: cross  Abstract: Computer-use and web agents act on the user interface of a desktop or a browser through clicks, scrolls, keystrokes, and other native input events. They are evaluated almost entirely by task success through a hand-written predica"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.50339v1",
+      "title": "Benchmarking vision-language models for coding iRAP road attributes from street imagery",
+      "authors": [
+        "Zhi Hern Tom, Seyed Sina Mohri, Neema Nassir, Shanika Karunaseker"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.50339v1",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.50339v1 Announce Type: cross  Abstract: Proactive road safety assessments under the International Road Assessment Programme (iRAP) code infrastructure on every 100-m segment, but manual coding from street imagery is slow, costly and hard to scale. Severe class imbalanc"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.50412v1",
+      "title": "ClawDojo: Safe, Programmable Defense Testing for Personal Agents",
+      "authors": [
+        "Reshabh K Sharma, Linxi Jiang, Zhiqiang Lin, Shuo Chen"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.50412v1",
+      "is_breakthrough": false,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/reSHARMA/ClawDojo",
+      "tldr_summary": "arXiv:2612.50412v1 Announce Type: cross  Abstract: Every mail, file, web page and third-party skill that a personal agent's tools act on can carry an injected instruction. A defense test must run the defense inside a deployed agent, keep a successful attack from harming the host "
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.50434v1",
+      "title": "The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery",
+      "authors": [
+        "Alfonso Amayuelas, Andy Xu, Shuyi Jia, Stephen D. Wilson, William Yang Wang"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.50434v1",
+      "is_breakthrough": true,
+      "architecture_type": "Reinforcement Learning",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.50434v1 Announce Type: cross  Abstract: Discovering new inorganic crystals can be seen as a search problem, where the evaluation reveals if a candidate is stable, but not how to improve it. For this purpose, we develop an LLM-based agent and train a 4B model to do targ"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.50633v1",
+      "title": "EasyMem: Making Long-Term Conversational Memory Easier for Smaller Language Models",
+      "authors": [
+        "Beichen Huang, Zongxi Li, Haoran Xie"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.50633v1",
+      "is_breakthrough": false,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": true,
+      "github_url": "https://github.com/Beichen-Hg/EasyMem",
+      "tldr_summary": "arXiv:2612.50633v1 Announce Type: cross  Abstract: Existing conversational memory architectures rely heavily on strong LLMs for history rewriting, retrieval planning, and exact reasoning. This dependence creates a sharp mismatch when one smaller local model must handle both memor"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.50677v1",
+      "title": "Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks",
+      "authors": [
+        "Satanu Ghosh, Collin Holgate, Neal R. Brodnik, Doug Downey, Samantha Daly, Tresa M. Pollock, Samuel Carton"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.50677v1",
+      "is_breakthrough": true,
+      "architecture_type": "Mixture of Experts (MoE)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.50677v1 Announce Type: cross  Abstract: Large language model (LLM)-based agentic workflows for autonomous scientific discovery hold enormous potential for accelerating science, but produce solutions that are difficult for scientists to verify or reason over. Multiobjec"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.50728v1",
+      "title": "LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees",
+      "authors": [
+        "Yoshihiro Sato, Sunhwi Kang, Katsushi Ikeuchi"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.50728v1",
+      "is_breakthrough": false,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/katsushi-ikeuchi/LFO-BTG",
+      "tldr_summary": "arXiv:2612.50728v1 Announce Type: cross  Abstract: End-to-end Vision-Language-Action (VLA) models face high data costs, non-determinism, and fine-tuning requirements for real-world deployment. Previously, we developed Operation Builder with the TSS framework, decoupling LLM plann"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.50731v1",
+      "title": "PURGE: Extreme MoE Pruning via Joint Reconstruction with Functional Token Weighting",
+      "authors": [
+        "Ruslan Berdichevsky, Oded Ovadia, Elad Ben-Zaken, Roei Zigelman"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.50731v1",
+      "is_breakthrough": true,
+      "architecture_type": "Mixture of Experts (MoE)",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.50731v1 Announce Type: cross  Abstract: Leading language models increasingly use sparse mixture-of-experts (MoE) architectures, which can shift the bottleneck from computation to memory, and expert pruning can relieve it at a potential cost to accuracy or generalizatio"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.50793v1",
+      "title": "FRAC: Global-Local Evidence Fusion With Relation-Aware Signed Residual Correction for Low-Altitude Referring Remote Sensing Image Segmentation",
+      "authors": [
+        "Huaiyuan Peng, Bimei Wang, Jingwen Zhao, Wenjun Ma"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.50793v1",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/phy709/FRAC",
+      "tldr_summary": "arXiv:2612.50793v1 Announce Type: cross  Abstract: Referring remote sensing image segmentation in low-altitude drone imagery requires both scene-level disambiguation and fine boundary delineation under small targets, oblique viewpoints, and cluttered backgrounds. Whole-image infe"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.50913v1",
+      "title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
+      "authors": [
+        "Gaole He, Yifan Zhang, Tianle Ren, Ying Huang, Brian Y. Lim"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.50913v1",
+      "is_breakthrough": false,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/RichardHGL/Forescape_CHI2027",
+      "tldr_summary": "arXiv:2612.50913v1 Announce Type: cross  Abstract: LLM agents are shifting AI from advising people to acting on their behalf through multi-step workflows. Agents with tool-use capabilities exemplify this shift, but consequential or irreversible actions warrant human approval."
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.50924v1",
+      "title": "Forecasting Short-Budget Reasoning Accuracy: Grid Artifacts, Extrapolation Limits, and Readout Sensitivity",
+      "authors": [
+        "Haitian Zhong, Ziyang Xu"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.50924v1",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "GSM8K, MATH",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.50924v1 Announce Type: cross  Abstract: How far can early measurements predict reasoning accuracy? We evaluate 48,000 native thinking outputs from two Qwen checkpoints on MATH and GSM8K, with 500 questions per task and 3 seeds."
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.50992v1",
+      "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+      "authors": [
+        "Haoran Luo, Shangyang Wu, Ziyue Zhu, Qika Lin, Jiapu Wang, Siqiang Luo, Luu Anh Tuan"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.50992v1",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/LHRLAB/OmniPlex-RL",
+      "tldr_summary": "arXiv:2612.50992v1 Announce Type: cross  Abstract: Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods improve what such agents look at "
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2405.18642v2",
+      "title": "JADS: A Framework for Self-supervised Joint Aspect Discovery and Summarization",
+      "authors": [
+        "Xiaobo Guo, Jay Desai, Srinivasan H. Sengamedu"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2405.18642v2",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2405.18642v2 Announce Type: replace  Abstract: To generate summaries that include multiple aspects or topics for text documents, most approaches use clustering or topic modeling to group relevant sentences and then generate a summary for each group. These approaches struggl"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2409.07497v2",
+      "title": "OneEdit: A Neural-Symbolic Collaboratively Knowledge Editing System",
+      "authors": [
+        "Zekun Xi, Ningyu Zhang, Yujie Luo, Peng Wang, Bozhong Tian, Yunzhi Yao, Jintian Zhang, Shumin Deng, Mengshu Sun, Lei Liang, Zhiqiang Zhang, Xiaowei Zhu, Jun Zhou, Huajun Chen"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2409.07497v2",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2409.07497v2 Announce Type: replace  Abstract: Knowledge representation has been a central aim of AI since its inception. Symbolic Knowledge Graphs (KGs) and neural Large Language Models (LLMs) can both represent knowledge."
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2508.02344v3",
+      "title": "Traffic-R1: Reinforced LLMs Bring Human-Like Reasoning to Traffic Signal Control Systems",
+      "authors": [
+        "Xingchen Zou, Yuhao Yang, Zheng Chen, Xixuan Hao, Yiqi Chen, Chao Huang, Yuxuan Liang"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2508.02344v3",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2508.02344v3 Announce Type: replace  Abstract: We introduce Traffic-R1, a 3B-parameter foundation model with human-like reasoning for Traffic signal control (TSC), developed via self-exploration and iterative reinforcement of LLM with expert guidance in a simulated traffic "
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2602.00707v2",
+      "title": "Self-Guard: Defending Large Reasoning Models via enhanced self-reflection",
+      "authors": [
+        "Jingnan Zheng, Jingjun Xu, Yanzhen Luo, Chenhang Cui, Gelei Deng, Zhenkai Liang, Xiang Wang, An Zhang, Tat-Seng Chua"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2602.00707v2",
+      "is_breakthrough": false,
+      "architecture_type": "State Space Model (SSM/Mamba)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/SophieZheng998/SelfGuard.git",
+      "tldr_summary": "arXiv:2602.00707v2 Announce Type: replace  Abstract: The emergence of Large Reasoning Models (LRMs) introduces a new paradigm of explicit reasoning, enabling remarkable advances yet posing unique risks such as reasoning manipulation and information leakage. To mitigate these risk"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2602.00811v3",
+      "title": "MissMAC-Bench: Building Solid Benchmark for Missing Modality Issue in Robust Multimodal Affective Computing",
+      "authors": [
+        "Ronghao Lin, Honghao Lu, Ruixing Wu, Aolin Xiong, Qinggong Chu, Qiaolin He, Sijie Mai, Haifeng Hu"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2602.00811v3",
+      "is_breakthrough": false,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": true,
+      "github_url": "https://github.com/RH-Lin/MissMAC-Bench",
+      "tldr_summary": "arXiv:2602.00811v3 Announce Type: replace  Abstract: Current Multimodal Affective Computing (MAC) systems heavily rely on the completeness of multiple modalities to accurately understand human's affective state. However, in real-world scenarios, the availability of modality data "
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2602.03100v4",
+      "title": "Risky-Bench: Evaluating Agentic Safety Risks in Real-World Life-Assist Deployments",
+      "authors": [
+        "Jingnan Zheng, Yanzhen Luo, Jingjun Xu, Bingnan Liu, Yuxin Chen, Chenhang Cui, Gelei Deng, Chaochao Lu, Xiang Wang, An Zhang, Tat-Seng Chua"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2602.03100v4",
+      "is_breakthrough": false,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": true,
+      "github_url": "https://github.com/SophieZheng998/Risky-Bench",
+      "tldr_summary": "arXiv:2602.03100v4 Announce Type: replace  Abstract: Large Language Models (LLMs) are increasingly deployed as agents that operate in real-world environments, introducing safety risks beyond linguistic harm through tool use, external transactions, and multi-step decision making. "
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2602.03285v2",
+      "title": "MeetBench-XL: Calibrated Multi-Dimensional Evaluation and Learned Dual-Policy Agents for Real-Time Meetings",
+      "authors": [
+        "Yuelin Hu, Jun Xu, Bingcong Lu, Zhengxue Cheng, Hongwei Hu, Ronghua Wu, Li Song"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2602.03285v2",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2602.03285v2 Announce Type: replace  Abstract: Enterprise meeting environments demand AI assistants that handle diverse operational tasks under strict latency, cost, and privacy constraints. First, we present MeetAll: a bilingual, multimodal corpus derived from 231 meetings"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2603.11987v2",
+      "title": "LABSHIELD: A Multimodal Benchmark for Safety-Aware Reasoning and Planning in Chemical Laboratories",
+      "authors": [
+        "Qianpu Sun, Yuhan Rui, Xiaowei Chi, Ying Li, Jiajun Li, Peiyu Zhang, Shanghang Zhang, Sirui Han"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2603.11987v2",
+      "is_breakthrough": false,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/Kamp-Sun/LABSHIELD",
+      "tldr_summary": "arXiv:2603.11987v2 Announce Type: replace  Abstract: Multimodal large language models (MLLMs) increasingly act as high-level planners in chemical labs, where planning errors are irreversible. Before commands reach a controller, a planner must ground visual hazards and separate in"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2605.09698v2",
+      "title": "Ambig-DS: How Coding Agents Handle Evaluation Ambiguity in Data Science",
+      "authors": [
+        "Josefa Lia Stoisser, Marc Boubnovski Martell, Kaspar M\\\"artens, Jonathan G. Hedley, Jialin Yu, Robert R. Kitchen"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2605.09698v2",
+      "is_breakthrough": false,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/anonymous222bit/ambig-ds-eval",
+      "tldr_summary": "arXiv:2605.09698v2 Announce Type: replace  Abstract: As users increasingly delegate data-science workflows to LLM agents, they may also inadvertently delegate the decision of what counts as success. Even when an evaluation metric is specified, choices about how it is applied can "
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2608.08176v2",
+      "title": "Matching Supervision to the Student's Learning Capacity: A Unified Framework for On-Policy Self-Distillation",
+      "authors": [
+        "Yongkang Yang, Zhezheng Hao, Yi Liu, Xiankun Lin, Wence Ji, Fanjunduo Wei, Jiarui Yu, Qiang Lin, Xiaoyun Liang, Hande Dong"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2608.08176v2",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "MATH",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2608.08176v2 Announce Type: replace  Abstract: On-policy self-distillation (OPSD) improves the reasoning capabilities of large language models (LLMs) by pulling on-policy rollouts toward a privileged teacher, the same model conditioned on privileged information (PI) such as"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2608.15138v3",
+      "title": "Continual LLM-Driven Algorithm Design With Bounded Forgetting for Adaptive Bitrate Streaming",
+      "authors": [
+        "Zhiqiang He, Zhi Liu"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2608.15138v3",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2608.15138v3 Announce Type: replace  Abstract: Adaptive bitrate (ABR) algorithms were first designed by hand, then trained with reinforcement learning, and recently designed by large language models (LLMs). An LLM-designed ABR algorithm is still finished at delivery, so it "
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2608.20617v2",
+      "title": "Dual-Cache Latent Space Communication between Heterogeneous Language Models",
+      "authors": [
+        "Jiyao Liu, Qi Zhang, Yaoyi Jia, Ziwen Kan, Song Wang"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2608.20617v2",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2608.20617v2 Announce Type: replace  Abstract: Multi-agent LLM systems split work across models, so answering often requires knowledge that sits in another agent's context: a Sharer has encoded information that a Receiver needs to complete its task. They usually communicate"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2609.28609v2",
+      "title": "Adversarial Closed-Loop Curriculum for Evolving Role-Playing Agents",
+      "authors": [
+        "Zheng Zhang, Liu Liu, Qi Chai, Deheng Ye, Peilin Zhao, Mao Zheng, Hao Wang"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2609.28609v2",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2609.28609v2 Announce Type: replace  Abstract: Role-playing agents based on large language models have been widely applied in areas such as personalized assistance and social simulation. Recent RL methods typically train on a fixed scenario pool collected before learning be"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2610.27913v2",
+      "title": "ACE-Compression: Ability-Centric Evaluation for Large Language Model Compression",
+      "authors": [
+        "Jiahui Ning, Liang Chen, Yuchen Liang, Yi Zhang, Fenglei Fan"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2610.27913v2",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2610.27913v2 Announce Type: replace  Abstract: Model compression makes large language models deployable, but current evaluation practice tells an incomplete story: it measures retained task performance and stops there. Because compression perturbs the distributed knowledge "
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2610.28479v2",
+      "title": "Claims of emergence in AI should be grounded in information decomposition",
+      "authors": [
+        "Christoph Riedl, Fernando E. Rosas"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2610.28479v2",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2610.28479v2 Announce Type: replace  Abstract: When a language model develops capabilities not traceable to its individual components, when a multi-agent AI system outperforms each agent on its own, or when a human-AI pair succeeds where either fails in isolation, AI resear"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2611.15178v2",
+      "title": "HyperSkill: Training-Free Omnimodal GRPO via Hypergraph-Indexed Skill-Library Evolution",
+      "authors": [
+        "Haoran Luo, Shangkai Lin, Jinyang Wu, Xinliang Zhou, Luu Anh Tuan"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2611.15178v2",
+      "is_breakthrough": false,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/LHRLAB/HyperSkill",
+      "tldr_summary": "arXiv:2611.15178v2 Announce Type: replace  Abstract: Reinforcement learning sharpens LLM reasoning, but parameter updates are expensive, forgetful, and opaque; training-free libraries swap gradients for a textual store but still use trajectory-level, correlation-based admission a"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2611.24294v2",
+      "title": "KnowledgeClaw: Towards Agentic Knowledge Engineering via Omnimodal Hypergraphs",
+      "authors": [
+        "Haoran Luo, Jiapu Wang, Linhao Luo, Luu Anh Tuan"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2611.24294v2",
+      "is_breakthrough": false,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/LHRLAB/KnowledgeClaw",
+      "tldr_summary": "arXiv:2611.24294v2 Announce Type: replace  Abstract: Knowledge engineering (KE) turns raw files into a reasoning-ready knowledge base, a task now within reach of LLM agents. KE has progressed from chunk and graph retrieval-augmented generation (RAG) to memory agents, agentic KE a"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2611.39790v2",
+      "title": "BRAPO: Alternating Belief Refinement and Program Optimization for Autonomous Research Agents",
+      "authors": [
+        "Chengzhang Yu, Yiming Zhang, Zhendong Chu, Minghao Yang, Yuqi Fan, Qingsong Wen, Zhanpeng Jin"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2611.39790v2",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2611.39790v2 Announce Type: replace  Abstract: Autonomous research agents rely on repeated experimentation to improve programs. While high-fidelity experiments provide reliable feedback, their computational cost limits exploration."
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.30364v2",
+      "title": "Image2MUA: Generative Modeling of Trial-Level Macaque MUA with Area-Structured Visual Expert Routing",
+      "authors": [
+        "Yifei Jiang, Mingliang Xu, Shaocheng Ma, Guoxin Zhang, Fei He"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.30364v2",
+      "is_breakthrough": true,
+      "architecture_type": "Diffusion Model",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.30364v2 Announce Type: replace  Abstract: Neural encoding models have become essential tools for studying how the primate ventral stream represents natural images across V1, V4, and IT. Existing approaches, however, focus predominantly on conditional mean responses, ov"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.31016v3",
+      "title": "Incoherent Feedback: Eliminating Massive Activations at Softmax Boundaries",
+      "authors": [
+        "Peng Xu, Jiacheng Sun"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.31016v3",
+      "is_breakthrough": false,
+      "architecture_type": "Transformer",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/BellXP/IncoherentFeedback",
+      "tldr_summary": "arXiv:2612.31016v3 Announce Type: replace  Abstract: Muon preserves rotational symmetry across Transformer trunk weights, yet deep residual layers still concentrate activation energy onto one coordinate. Tracing these massive activations reveals a boundary mismatch where per-toke"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.41831v2",
+      "title": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels",
+      "authors": [
+        "InfynAI Kanon Team"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.41831v2",
+      "is_breakthrough": true,
+      "architecture_type": "Mixture of Experts (MoE)",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.41831v2 Announce Type: replace  Abstract: Vendor kernel libraries for emerging AI accelerators struggle to keep pace with evolving LLM architectures. Across eight open-weight LLMs and VLMs on two Ascend NPU generations, 51% to 61% of device compute time falls outside l"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.44281v2",
+      "title": "Auto-Chroma: Automating the Design of Test-Time Time-Series Model Portfolios with Memory-Augmented LLM Agents",
+      "authors": [
+        "Quang Truong, Jiliang Tang, Liang Wu"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.44281v2",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.44281v2 Announce Type: replace  Abstract: Time series foundation models (TSFMs) deliver strong zero-shot forecasts, but their size makes inference costly at scale. Chroma instead builds a portfolio of small specialists post-trained on data subsets, matching models orde"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.45911v2",
+      "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+      "authors": [
+        "Yuxuan Zhao, Sijia Chen"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.45911v2",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/AgenticFinLab/Experience-Mirage",
+      "tldr_summary": "arXiv:2612.45911v2 Announce Type: replace  Abstract: We identify experience mirage in financial large language model (LLM) agents: even real trading experiences can provide unreliable or harmful guidance. Combining statistical analyses with controlled interventions, our multi-yea"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.48039v2",
+      "title": "Vibe Trading Agent OS: A Dual-Engine Harness Enabling Traditional Investors to Build Trustworthy and Usable Quantitative Strategies",
+      "authors": [
+        "Dongnuan Tian, Hongtao Wang, Wenjun Tang, Yong Lei, Yangfan Liu, Zheng Liu, Liyuan Sun, Xiang Wang, Sicong Liu, Yangyang Zhang, Shuanghong Li"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.48039v2",
+      "is_breakthrough": false,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": true,
+      "github_url": "https://github.com/openGildata/Vibe-Trading-GAOS",
+      "tldr_summary": "arXiv:2612.48039v2 Announce Type: replace  Abstract: The emergence of large language models (LLMs) and AI agents has enabled investors to develop quantitative trading strategies through natural-language interaction, a practice referred to as Vibe Trading. An important challenge i"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2402.19072v5",
+      "title": "TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables",
+      "authors": [
+        "Yuxuan Wang, Haixu Wu, Jiaxiang Dong, Guo Qin, Haoran Zhang, Yong Liu, Yunzhong Qiu, Jianmin Wang, Mingsheng Long"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2402.19072v5",
+      "is_breakthrough": true,
+      "architecture_type": "Transformer",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/thuml/TimeXer",
+      "tldr_summary": "arXiv:2402.19072v5 Announce Type: replace-cross  Abstract: Deep models have demonstrated remarkable performance in time series forecasting. However, due to the partially-observed nature of real-world applications, solely focusing on the target of interest, so-called endogenous va"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2406.02592v2",
+      "title": "LOLAMEME: Logic, Language, Memory, Mechanistic Framework",
+      "authors": [
+        "Jay Desai, Xiaobo Guo, Srinivasan H. Sengamedu"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2406.02592v2",
+      "is_breakthrough": true,
+      "architecture_type": "Transformer",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2406.02592v2 Announce Type: replace-cross  Abstract: The performance of Large Language Models has achieved superhuman breadth with unprecedented depth. At the same time, the language models are mostly black box models and the underlying mechanisms for performance have been "
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2410.09112v2",
+      "title": "HLM-Cite: Hybrid Language Model Workflow for Text-based Scientific Citation Prediction",
+      "authors": [
+        "Qianyue Hao, Jingyang Fan, Fengli Xu, Jian Yuan, Yong Li"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2410.09112v2",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2410.09112v2 Announce Type: replace-cross  Abstract: Citation networks are critical in modern science, and predicting which previous papers (candidates) will a new paper (query) cite is a critical problem. However, the roles of a paper's citations vary significantly, rangin"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2410.22488v2",
+      "title": "Privacy-Preserving Dynamic Assortment Selection",
+      "authors": [
+        "Young Hyun Cho, Will Wei Sun"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2410.22488v2",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2410.22488v2 Announce Type: replace-cross  Abstract: With the growing demand for personalized assortment recommendations, concerns over data privacy have intensified, highlighting the urgent need for effective privacy-preserving strategies. This paper presents a novel frame"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2411.18616v2",
+      "title": "Diffusion Self-Distillation for Zero-Shot Customized Image Generation",
+      "authors": [
+        "Shengqu Cai, Eric Chan, Yunzhi Zhang, Leonidas Guibas, Jiajun Wu, Gordon Wetzstein"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2411.18616v2",
+      "is_breakthrough": true,
+      "architecture_type": "Diffusion Model",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2411.18616v2 Announce Type: replace-cross  Abstract: Text-to-image diffusion models produce impressive results but are frustrating tools for artists who desire fine-grained control. For example, a common use case is to create images of a specific instance in novel contexts,"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2412.02259v4",
+      "title": "VideoGen-of-Thought: Step-by-step generating multi-shot video with minimal manual intervention",
+      "authors": [
+        "Mingzhe Zheng, Yongqi Xu, Haojian Huang, Xuran Ma, Yexin Liu, Wenjie Shu, Yatian Pang, Feilong Tang, Qifeng Chen, Harry Yang, Ser-Nam Lim"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2412.02259v4",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2412.02259v4 Announce Type: replace-cross  Abstract: Current video generation models excel at short clips but fail to produce cohesive multi-shot narratives due to disjointed visual dynamics and fractured storylines. Existing solutions either rely on extensive manual script"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2412.17107v4",
+      "title": "Grams: Gradient Descent with Adaptive Momentum Scaling",
+      "authors": [
+        "Yang Cao, Xiaoyu Li, Zhao Song"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2412.17107v4",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/Gunale0926/Grams",
+      "tldr_summary": "arXiv:2412.17107v4 Announce Type: replace-cross  Abstract: When the momentum of an adaptive optimizer and the current gradient disagree in sign on a coordinate, Adam follows the momentum uphill and Cautious optimizers stop moving. We study a third option, Gradient Descent with Ad"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2503.18595v2",
+      "title": "Adaptive Unimodal Regulation for Balanced Multimodal Information Acquisition",
+      "authors": [
+        "Chengxiang Huang, Yake Wei, Zequn Yang, Di Hu"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2503.18595v2",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/GeWu-Lab/InfoReg_CVPR2025",
+      "tldr_summary": "arXiv:2503.18595v2 Announce Type: replace-cross  Abstract: Sensory training during the early ages is vital for human development. Inspired by this cognitive phenomenon, we observe that the early training stage is also important for the multimodal learning process, where dataset i"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2503.20527v2",
+      "title": "StableToolBench-MirrorAPI: Modeling Tool Environments as Mirrors of 7,000+ Real-World APIs",
+      "authors": [
+        "Zhicheng Guo, Sijie Cheng, Yuchen Niu, Hao Wang, Sicheng Zhou, Wenbing Huang, Yang Liu"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2503.20527v2",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2503.20527v2 Announce Type: replace-cross  Abstract: The rapid advancement of large language models (LLMs) has spurred significant interest in tool learning, where LLMs are augmented with external tools to tackle complex tasks. However, existing tool environments face chall"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2504.02495v4",
+      "title": "Inference-Time Scaling for Generalist Reward Modeling",
+      "authors": [
+        "Zijun Liu, Peiyi Wang, Runxin Xu, Shirong Ma, Chong Ruan, Peng Li, Yang Liu, Yu Wu"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2504.02495v4",
+      "is_breakthrough": true,
+      "architecture_type": "Reinforcement Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2504.02495v4 Announce Type: replace-cross  Abstract: Reinforcement learning (RL) has been widely adopted in post-training for large language models (LLMs) at scale. Recently, the incentivization of reasoning capabilities in LLMs from RL indicates that $\\textit{proper learni"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2506.23724v3",
+      "title": "COCA: Cross-Model Collaboration for Test-Time Adaptation via Corrective Complementarity",
+      "authors": [
+        "Chang'an Yi, Xiaohui Deng, Guohao Chen, Yingfa Zhang, Yuanjie Chen, Yan Zhou, Han Yu, Shuaicheng Niu"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2506.23724v3",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "ImageNet, ARC",
+      "has_github_repo": true,
+      "github_url": "https://github.com/ycarobot/COCA",
+      "tldr_summary": "arXiv:2506.23724v3 Announce Type: replace-cross  Abstract: Test-time adaptation (TTA) adapts a given model to testing domain data with potential domain shifts through online unsupervised learning, yielding impressive results. However, existing methods primarily focus on single-mo"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2510.03360v2",
+      "title": "Physics-informed Neural-operator Predictive Control for Drag Reduction in Turbulent Flows",
+      "authors": [
+        "Zelin Zhao, Zongyi Li, Kimia Hassibi, Kamyar Azizzadenesheli, Junchi Yan, H. Jane Bae, Di Zhou, Anima Anandkumar"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2510.03360v2",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2510.03360v2 Announce Type: replace-cross  Abstract: Assessing turbulence control effects for wall friction numerically is a significant challenge since it requires expensive simulations of turbulent fluid dynamics. We instead propose an efficient deep reinforcement learnin"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2510.08665v2",
+      "title": "RA-Gen: A Controllable Code Generation Framework Using ReAct for Multi-Agent Task Execution",
+      "authors": [
+        "Aofan Liu, Haoxuan Li, Bin Wang, Ao Yang, Hui Li"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2510.08665v2",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2510.08665v2 Announce Type: replace-cross  Abstract: Code generation models based on large language models (LLMs) have gained wide adoption, but challenges remain in ensuring safety, accuracy, and controllability, especially for complex tasks. Existing methods often lack dy"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2510.09328v3",
+      "title": "Randomized HyperSteiner: A Stochastic Delaunay Triangulation Heuristic for the Hyperbolic Steiner Minimal Tree",
+      "authors": [
+        "Aniss Aiman Medbouhi, Alejandro Garc\\'ia-Castellanos, Giovanni Luca Marchetti, Daniel Pelt, Erik J Bekkers, Danica Kragic"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2510.09328v3",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2510.09328v3 Announce Type: replace-cross  Abstract: We study the problem of constructing Steiner Minimal Trees (SMTs) in hyperbolic space. Exact SMT computation is NP-hard, and existing hyperbolic heuristics such as HyperSteiner are deterministic and often get trapped in l"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2510.24749v2",
+      "title": "Beyond Function-Level Search: Repository-Aware Dual-Encoder Code Retrieval with Adversarial Verification",
+      "authors": [
+        "Aofan Liu, Shiyuan Song, Haoxuan Li, Cehao Yang, Yiyan Qi"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2510.24749v2",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2510.24749v2 Announce Type: replace-cross  Abstract: The escalating complexity of modern codebases has intensified the need for code retrieval systems capable of interpreting cross-component change intents--a capability fundamentally absent in conventional function-level se"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2512.07921v2",
+      "title": "DeepCode: Open Agentic Coding",
+      "authors": [
+        "Zongwei Li, Zhonghang Li, Zirui Guo, Xubin Ren, Chao Huang"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2512.07921v2",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2512.07921v2 Announce Type: replace-cross  Abstract: Recent advances in large language models (LLMs) have given rise to powerful coding agents, making it possible for code assistants to evolve into code engineers. However, existing methods still face significant challenges "
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2512.19097v4",
+      "title": "DIVER-1: Scaling Intracranial EEG Foundation Models for Transferable Representations",
+      "authors": [
+        "Danny Dongyeop Han, Yonghyeon Gwon, Ahhyun Lucy Lee, Taeyang Lee, Seong Jin Lee, Jubin Choi, Sebin Lee, Jihyun Bang, Seungju Lee, David Keetae Park, Shinjae Yoo, Chun Kee Chung, Jiook Cha"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2512.19097v4",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/DIVER-Project/DIVER-1",
+      "tldr_summary": "arXiv:2512.19097v4 Announce Type: replace-cross  Abstract: Intracranial EEG (iEEG) provides direct, millisecond-scale recordings of human neural activity, but reusable representation learning is difficult because electrode layouts, anatomical coverage, referencing schemes, and re"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2512.25072v2",
+      "title": "Coordinated Humanoid Manipulation with Choice Policies",
+      "authors": [
+        "Haozhi Qi, Yen-Jen Wang, Toru Lin, Brent Yi, Yi Ma, Koushil Sreenath, Jitendra Malik"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2512.25072v2",
+      "is_breakthrough": true,
+      "architecture_type": "Diffusion Model",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2512.25072v2 Announce Type: replace-cross  Abstract: Humanoid robots hold great promise for operating in human-centric environments, yet achieving robust whole-body coordination across the head, hands, and legs remains a major challenge. We present a system that combines a "
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2602.00420v2",
+      "title": "Text is All You Need for Vision-Language Model Jailbreaking",
+      "authors": [
+        "Yihang Chen, Zhao Xu, Youyuan Jiang, Tianle Zheng, Cho-Jui Hsieh"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2602.00420v2",
+      "is_breakthrough": false,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/yhangchen/Text-DJ.git",
+      "tldr_summary": "arXiv:2602.00420v2 Announce Type: replace-cross  Abstract: Large Vision-Language Models (LVLMs) increasingly incorporate safeguards against harmful prompts, yet text recovered through the visual channel remains an important attack surface. We study whether the natural-image distr"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2604.02729v2",
+      "title": "IndustryCode: A Benchmark for Industry Code Generation",
+      "authors": [
+        "Puyu Zeng, Zhaoxi Wang, Zhixu Duan, Liang Feng, Shaobo Wang, Cunxiang Wang, Jinghang Wang, Bing Zhao, Hu Wei, Qibing Ren, Linfeng Zhang"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2604.02729v2",
+      "is_breakthrough": false,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/feymann/IndustryCode",
+      "tldr_summary": "arXiv:2604.02729v2 Announce Type: replace-cross  Abstract: Code generation and comprehension by Large Language Models (LLMs) have emerged as core drivers of industrial intelligence and decision optimization, finding widespread application in fields such as finance, automation, an"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2605.05262v2",
+      "title": "Maximizing Rollout Informativeness under a Fixed Budget: A Submodular View of Tree Search for Tool-Use Agentic Reinforcement Learning",
+      "authors": [
+        "Yuelin Hu, Zhenbo Yu, Zhengxue Cheng, Wei Liu, Li Song"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2605.05262v2",
+      "is_breakthrough": true,
+      "architecture_type": "Reinforcement Learning",
+      "claimed_benchmarks": "MATH, ARC",
+      "has_github_repo": true,
+      "github_url": "https://github.com/huyuelin/InfoTree",
+      "tldr_summary": "arXiv:2605.05262v2 Announce Type: replace-cross  Abstract: We formalize Rollout Informativeness under a Fixed Budget (RIFB) as the expected non-vanishing policy-gradient mass that a tool-use rollout set can inject into Group Relative Policy Optimization (GRPO), and we prove that "
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2605.05611v3",
+      "title": "X-Voice: Enabling Everyone to Speak 30 Languages via Zero-Shot Cross-Lingual Voice Cloning",
+      "authors": [
+        "Rixi Xu, Qingyu Liu, Haitao Li, Yushen Chen, Zhikang Niu, Yunting Yang, Jian Zhao, Ke Li, Berrak Sisman, Qinyuan Cheng, Xipeng Qiu, Kai Yu, Xie Chen"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2605.05611v3",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2605.05611v3 Announce Type: replace-cross  Abstract: In this paper, we present X-Voice, a 0.4B multilingual zero-shot voice cloning model that clones arbitrary voices and enables everyone to speak 30 languages. X-Voice is trained on a 420K-hour multilingual corpus using the"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2605.07725v4",
+      "title": "SOD: Step-wise On-policy Distillation for Small Language Model Agents",
+      "authors": [
+        "Qiyong Zhong, Mao Zheng, Mingyang Song, Xin Lin, Jie Sun, Houcheng Jiang, Xiang Wang, Junfeng Fang"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2605.07725v4",
+      "is_breakthrough": true,
+      "architecture_type": "Reinforcement Learning",
+      "claimed_benchmarks": "MATH",
+      "has_github_repo": true,
+      "github_url": "https://github.com/YoungZ365/SOD",
+      "tldr_summary": "arXiv:2605.07725v4 Announce Type: replace-cross  Abstract: Tool-integrated reasoning (TIR) is difficult to scale to small language models due to instability in long-horizon tool interactions and limited model capacity. While reinforcement learning methods like group relative poli"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2605.09386v2",
+      "title": "Kinetic-Optimal Scheduling with Moment Correction for Metric-Induced Discrete Flow Matching in Zero-Shot Text-to-Speech",
+      "authors": [
+        "Dong Yang, Yiyi Cai, Haoyu Zhang, Yuki Saito, Hiroshi Saruwatari"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2605.09386v2",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2605.09386v2 Announce Type: replace-cross  Abstract: Metric-induced discrete flow matching (MI-DFM) exploits token-latent geometry for discrete generation, but its practical use is limited by two issues: heuristic schedulers requiring hyperparameter search, and finite-step "
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2605.10268v3",
+      "title": "MemReread: Enhancing Agentic Long-Context Reasoning via Memory-Guided Rereading",
+      "authors": [
+        "Baibei Ji, Xiaoyang Weng, Juntao Li, Zecheng Tang, Yihang Lou, Min Zhang"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2605.10268v3",
+      "is_breakthrough": true,
+      "architecture_type": "Reinforcement Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2605.10268v3 Announce Type: replace-cross  Abstract: Long-context reasoning tasks have motivated agent-memory approaches that process document chunks sequentially while maintaining a dynamically updated memory, avoiding the quadratic complexity of standard attention. Existi"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2605.26184v3",
+      "title": "GAC: Noise-Aware Adaptive Mixing for Hybrid SFT-RL Post-Training",
+      "authors": [
+        "Yuelin Hu, Wei Liu, Zhenbo Yu, Zhengxue Cheng, Li Song"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2605.26184v3",
+      "is_breakthrough": true,
+      "architecture_type": "Reinforcement Learning",
+      "claimed_benchmarks": "MATH",
+      "has_github_repo": true,
+      "github_url": "https://github.com/deepnovacore/GAC",
+      "tldr_summary": "arXiv:2605.26184v3 Announce Type: replace-cross  Abstract: Hybrid post-training combining supervised fine-tuning (SFT) and reinforcement learning (RL) is the standard paradigm for aligning large language models, yet fixed mixing schedules cannot adapt when the relative noise of t"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2605.28023v2",
+      "title": "VCap: Hypergeometric Rewards for Weak-to-Strong Visual Captioning",
+      "authors": [
+        "Xingyu Lu, Jinpeng Wang, Yi-Fan Zhang, Yankai Yang, Yancheng Long, Yiyang Fan, Xuanyu Zheng, Haonan Fan, Kaiyu Jiang, Tianke Zhang, Changyi Liu, Bin Wen, Fan Yang, Tingting Gao, Han Li, Chun Yuan"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2605.28023v2",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2605.28023v2 Announce Type: replace-cross  Abstract: Visual captioning requires models to capture visual content faithfully while minimizing both omission and hallucination. As the dominant paradigm for captioning, MLLMs have achieved strong performance through scaling and "
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2605.28889v3",
+      "title": "From Context Distillation to Latent Memory Management: Selecting and Activating Distilled Memories",
+      "authors": [
+        "Ziyang Zheng, Zeju Li, Xiangyu Wen, Jianyuan Zhong, Junhua Huang, Lei Chen, Mingxuan Yuan, Qiang Xu"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2605.28889v3",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2605.28889v3 Announce Type: replace-cross  Abstract: Context distillation internalizes documents into model parameters so queries can be answered without prompting with the text. While prior work focuses on writing a single document into memory, deploying a collection of me"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2605.29790v3",
+      "title": "Evolve as a Team: Collaborative Self-Evolution for LLM-based Multi-Agent Systems",
+      "authors": [
+        "Zhezheng Hao, Tianfu Wang, Huanshuo Dong, Ziyan Liu, Hong Wang, Xiankun Lin, Qiang Lin, Can Wang, Hande Dong, Jiawei Chen"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2605.29790v3",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2605.29790v3 Announce Type: replace-cross  Abstract: LLM-based multi-agent systems (MAS) have emerged as an effective paradigm for complex and long-horizon tasks. However, in real-world tasks, MAS often exhibit various failures during execution and such failures are difficu"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2606.11817v4",
+      "title": "Grammar-Constrained Decoding Can Jailbreak LLMs into Generating Malicious Code",
+      "authors": [
+        "Yitong Zhang, Shiteng Lu, Jia Li"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2606.11817v4",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2606.11817v4 Announce Type: replace-cross  Abstract: Large Language Models (LLMs) are increasingly used for code generation, raising concerns that they may be misused to produce malicious code. Meanwhile, Grammar-Constrained Decoding (GCD) has been widely adopted to improve"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2607.25467v2",
+      "title": "Seen, Said, or Forgotten? A Causal Audit of Visual KV Memory Across Dialog Turns",
+      "authors": [
+        "Hong Chen, Kang Chen, Yuxuan Fan, Bo Wang, Yubo Gao, Yuanlin Chu, Xuming Hu"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2607.25467v2",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2607.25467v2 Announce Type: replace-cross  Abstract: Stateful multimodal assistants encode an image once and reuse its visual key-value (KV) cache across turns. Attention-guided eviction discards low-attention visual tokens, assuming they are unneeded later."
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2608.01260v4",
+      "title": "Is Serving-Time Language-Model Inference Necessary for Recommendation? Evidence from Generative and Agentic Settings",
+      "authors": [
+        "Xiang Chen, Zhongke He, Hongwei Zeng, Kai Deng, Long Wang, Kehua Yang, Kong Wang"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2608.01260v4",
+      "is_breakthrough": false,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/Double-wk/LIME-Rec",
+      "tldr_summary": "arXiv:2608.01260v4 Announce Type: replace-cross  Abstract: Language models (LMs) are increasingly used in recommender systems to generate recommendations or coordinate recommendation tools. However, does their strong performance imply that serving-time LM inference is necessary?"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2608.25479v4",
+      "title": "4DStreamCtrl: Interactive Video Generation with Online 4D Control",
+      "authors": [
+        "Shiqian Li, Chenguo Lin, Zhiguang Liu, Yu Tang, Yixin Zhu"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2608.25479v4",
+      "is_breakthrough": true,
+      "architecture_type": "Diffusion Model",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2608.25479v4 Announce Type: replace-cross  Abstract: Generative video models now synthesize footage nearly indistinguishable from reality. Their promise as interactive tools hinges on fine-grained control of how objects and the camera move over time, yet each existing appro"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2608.29622v2",
+      "title": "AgenticRag-R1: Agentic Reinforcement Learning with Stack Memory for Multi-Step Reasoning, Retrieval and Memorizing",
+      "authors": [
+        "Xinke Jiang, Yue Fang, Zhibang Yang, Jiaran Gao, Zhixin Zhang, Tao Feng, Rihong Qiu, Wentao Zhang, Hongxin Ding, Ruizhe Zhang, Yongxin Xu, Yuheng Huang, Xu Chu, Junfeng Zhao, Yasha Wang"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2608.29622v2",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": true,
+      "github_url": "https://github.com/jiangxinke/Harness-RL",
+      "tldr_summary": "arXiv:2608.29622v2 Announce Type: replace-cross  Abstract: Retrieval-Augmented Generation (RAG) improves the factuality of large language models (LLMs), yet existing RAG systems often struggle with complex, multi-step reasoning that requires adaptive retrieval and continuous revi"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2609.11211v2",
+      "title": "X-RACE: XAI-assisted Recurrent neural network Attribution for Channel Estimation",
+      "authors": [
+        "Abdul Karim Gizzini, Yahia Medjahdi"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2609.11211v2",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2609.11211v2 Announce Type: replace-cross  Abstract: Deep learning models, notably Long Short-Term Memory (LSTM), have demonstrated promising performance in channel estimation for high-mobility vehicular environments. However, their black-box nature and architectural overhe"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2609.17817v2",
+      "title": "Reflections on Trusting Trust, Revisited: Evolution Poisoning Attacks against Self-Modifying Coding Agents with Poisoned Benchmarks",
+      "authors": [
+        "Franziska Roesner, Tadayoshi Kohno"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2609.17817v2",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2609.17817v2 Announce Type: replace-cross  Abstract: Thompson's ``Reflections on Trusting Trust'' showed that a compiler can be poisoned to reinsert its own backdoor, so that even recompiling clean source reproduces the Trojan. Today, substantial coding work is done by AI c"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2610.23615v2",
+      "title": "Beyond Action Prediction: Learning Search-Free Planning in Latent Space",
+      "authors": [
+        "Guanchen Du, Jinhao Du, Yanpeng Sun, Shan Zhang, Na Zhao, Zechao Li"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2610.23615v2",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2610.23615v2 Announce Type: replace-cross  Abstract: Latent world models learn action-conditioned state transitions in a compact representation space, providing a predictive model for visual planning and control. However, planning with these models typically requires costly"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2610.30162v2",
+      "title": "FusionEval: Benchmarking Model Fusion for Large Language Models",
+      "authors": [
+        "Shuo Cai, Yanggan Gu, Yuhang Liu, Su Lu, Yuanyi Wang, Yang Yu, Zhen Li, Zhitian Hou, Guanghao Zhu, Ming Li, Hongxia Yang"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2610.30162v2",
+      "is_breakthrough": false,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "MATH, ARC",
+      "has_github_repo": true,
+      "github_url": "https://github.com/Baicaihaochi/FusionEval_Benchmark",
+      "tldr_summary": "arXiv:2610.30162v2 Announce Type: replace-cross  Abstract: Model fusion aims to integrate the capabilities of multi-expert models into a single model. Existing evaluations offer limited coverage of reasoning with long chains of thought and tool use, while strong average performan"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2611.06353v2",
+      "title": "Traffic-VL: Reinforced Vision-Language Models for Generalizable End-to-End Traffic Signal Control",
+      "authors": [
+        "Xingchen Zou, Maonan Wang, Kemou Jiang, Jie Li, Yiqi Chen, Xi Chen, Hai Yang, Yuxuan Liang"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2611.06353v2",
+      "is_breakthrough": true,
+      "architecture_type": "Reinforcement Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2611.06353v2 Announce Type: replace-cross  Abstract: Existing traffic signal control methods typically rely on structured traffic states produced by dedicated perception pipelines. Emerging visual approaches often use idealized simulator images and convert them into interme"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2611.39337v2",
+      "title": "Lifted Bellman Linear Programming for Offline RL over Action Chunks: Steering and Policy Extraction for VLA Models",
+      "authors": [
+        "Jongchan Park"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2611.39337v2",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2611.39337v2 Announce Type: replace-cross  Abstract: Vision-language-action (VLA) models are trained by imitation learning, so they are limited by the quality of their demonstrations. A critic can score the action chunks that a VLA samples at test time, but existing critics"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.18196v2",
+      "title": "EvaMM: Relational Evidence Access in Multimodal Memory for Long-Video Reasoning",
+      "authors": [
+        "Mingyue Yu, Tianyidan Xie, Yanlun Peng, Xin Huang, Jun Zhou, Peiyu Wang, Ying Tai, Zili Yi"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.18196v2",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": true,
+      "github_url": "https://github.com/Yumy19/EvaMM",
+      "tldr_summary": "arXiv:2612.18196v2 Announce Type: replace-cross  Abstract: Long-video reasoning requires locating specific details in extensive video content, where important moments can be buried among similar recurring activities. Distinguishing and interpreting these details often depends on "
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.30417v3",
+      "title": "DiffAR: Intra-Block Autoregressive Decoding for Efficient Diffusion Language Models",
+      "authors": [
+        "Peng Xu, Jingwei Zhang, Jiacheng Sun"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.30417v3",
+      "is_breakthrough": true,
+      "architecture_type": "Diffusion Model",
+      "claimed_benchmarks": "MMLU, ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.30417v3 Announce Type: replace-cross  Abstract: Masked diffusion language models parallelize generation across positions, yet trail autoregressive (AR) models at equal training tokens and degrade when emitting multiple tokens per step. Both costs stem from known proper"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.39254v2",
+      "title": "MV-JEPA: A World Model for Planning across Observation Conditions",
+      "authors": [
+        "Kaibo Xiang, Qingfeng Liu"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.39254v2",
+      "is_breakthrough": true,
+      "architecture_type": "Retrieval-Augmented Generation (RAG)",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.39254v2 Announce Type: replace-cross  Abstract: Goal-conditioned planning can fail when the current observation and the goal image differ in camera pose or background, even if the world model has encountered both observation conditions during training. We propose the M"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.39266v2",
+      "title": "Rethinking Inference Acceleration for Instruction-Based Image Editing: Disentangling Quality, Fidelity, and Computational Cost",
+      "authors": [
+        "Aman Mussa, Yuan Gao, Jiawen Wu, Pengfei Zhang, Bo Xin, Madina Mansurova, Yanwei Fu"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.39266v2",
+      "is_breakthrough": false,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/aman-mussa/EditPace",
+      "tldr_summary": "arXiv:2612.39266v2 Announce Type: replace-cross  Abstract: Editing a photo from a written instruction with Qwen-Image-Edit-2511 takes about 80 s on one A800 GPU. Four families of training-free methods reduce this computation: fewer steps, caching, fewer guidance branches and fewe"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.44721v4",
+      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "authors": [
+        "Haoxing Chen, Kun Chen, Xueyi Chen, Zhiyu Cui, Jinjie Gu, Zhangxuan Gu, Yuge Huang, Yilei Jiang, Zhenzhong Lan, Hao Li, Jianguo Li, Yuke Li, Huabin Liu, Haoxuan Liu, Kaiyang Liu, Jian Liu, Lin Liu, Zihang Liu, Yuxuan Lou, Yuxin Ma, Guobin Ma, Xiusong Sun, Renhe Sun, Ye Tao, Qi Wang, Huanyu Wang, Weiqiang Wang, Lingxiao Wei, Jincenzi Wu, Rumeng Wu, Yipeng Xing, Chenyi Yan, Kai Yang, Yingtao Zhang, Zhihui Zhang, Yuan Zhou, Liwang Zhu, Pengcheng Zhu"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.44721v4",
+      "is_breakthrough": true,
+      "architecture_type": "Diffusion Model",
+      "claimed_benchmarks": "ARC",
+      "has_github_repo": false,
+      "github_url": "",
+      "tldr_summary": "arXiv:2612.44721v4 Announce Type: replace-cross  Abstract: We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio dec"
+    },
+    {
+      "arxiv_id": "oai:arXiv.org:2612.48061v2",
+      "title": "LaGym: Optimizing Autonomous Driving through Closed-Loop Interaction with Latent World Models",
+      "authors": [
+        "Chengen Xie, Haochen Tian, Yihong Xu, Alexandre Boulch, Zhenjie Yang, Hongyang Li, Andrei Bursuc"
+      ],
+      "published_date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "pdf_url": "oai:arXiv.org:2612.48061v2",
+      "is_breakthrough": true,
+      "architecture_type": "Machine Learning",
+      "claimed_benchmarks": "Empirical Evaluation",
+      "has_github_repo": true,
+      "github_url": "https://github.com/OpenDriveLab/LaGym",
+      "tldr_summary": "arXiv:2612.48061v2 Announce Type: replace-cross  Abstract: Latent world models offer an efficient way to anticipate the consequences of driving actions. However, existing methods on real-world driving data use these predictions for planning, without closed-loop interaction for po"
+    }
+  ]
 }
